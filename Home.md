@@ -1,5 +1,5 @@
 ,이것은 홈이다.
 
-troubleshooting
+[truble-shooting](https://github.com/SKIAHongJinHo/thisiscat2/wiki/truble-shooting)
 
 QA (Processor)
