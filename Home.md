@@ -1,4 +1,4 @@
-,이것은 홈이다.
+이것은 홈이다.
 
 [truble-shooting](https://github.com/SKIAHongJinHo/thisiscat2/wiki/truble-shooting)
 
