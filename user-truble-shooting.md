@@ -26,6 +26,8 @@
     * Calibration이 끝나면 save refinement를 누른다.
 
   * 장기간 사용하다 보면 depth calibration의 오차가 발생할 수 있으며 해당 사진과 같다.
+  * 해당 사진과 같이 평평한 벽에서 1.2m (4ft) 거리를 두고 진행한다.
 
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/62aa5fb9-4ecc-4938-958b-39c8ea487b6e)
 
 
