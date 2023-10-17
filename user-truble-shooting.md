@@ -14,3 +14,9 @@
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
 
 
+* Scan이 상하좌우가 아닌 다른 부분이 맞지 않는 경우
+* “Place the target in the center of the screen." 문구가 뜨는 경우
+  * Calibration폴더 안의 ‘Calibration’ App을 실행한다.
+    1. 물음표 아이콘을 누른다.
+
+
