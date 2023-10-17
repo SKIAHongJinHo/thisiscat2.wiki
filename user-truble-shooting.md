@@ -25,5 +25,7 @@
     * Depth calibration을 진행한다.
     * Calibration이 끝나면 save refinement를 누른다.
 
+  * 장기간 사용하다 보면 depth calibration의 오차가 발생할 수 있으며 해당 사진과 같다.
+
 
 
