@@ -4,7 +4,7 @@
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a7840aca-ccf4-434e-ae0d-13dcc5c707ab)
 
--
+---
 
 **Scene Quality가 낮아 'Advice: Try to find a more messy, or complex-looking area**
 * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
