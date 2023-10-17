@@ -1,1 +1,1 @@
-* Server Upload 
+* [Server Upload](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Server-Upload)
