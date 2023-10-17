@@ -33,5 +33,7 @@
   *  디바이스 뒤편의 케이블을 연결한다.
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ee7ab6e8-d180-4033-9e39-84cbc6b3d183)
 
+# Sensor
+
 
 
