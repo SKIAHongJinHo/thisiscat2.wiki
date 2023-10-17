@@ -59,6 +59,8 @@
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/d1391a95-a9a0-4089-b468-fcae582d8394)
 
+---
+
 * 스캔 후, ‘AR Tracking lost’ 또는 ‘Keep at least 40cm away from patient. Too close!’ 이라는 문구가 나타나는 경우
   * Scene이 다시 대상에 맞을 때까지 대상으로부터 디바이스를 멀리 한다. (40cm 이상, 150cm 이하 권장)
   * 3D 스캔을 다시 한다.
