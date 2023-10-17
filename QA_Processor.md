@@ -6,7 +6,7 @@
 |작업자|수정 일자|발생 상황|정상 작동|
 |--------|---|---|--------------------------------------|
 |홍진호|20231013|Server Upload 실패시 알림이 필요함. |Upload중에 서버 연결을 끊어서 경고 알림이 뜨는지 확인|
-|홍진호|20231013|Bone Segmentation 후 Server로 Upload가 안됨. |Auto Bone Segementation 기능 사용후 Server Upload가 되는지 확인 및 dev 페이지에서 데이터 확인.|
+|홍진호|20231013|Bone Segmentation 후 Server로 Upload가 안됨. |Auto Bone Segementation 기능 사용후 Server Upload가 성공 및 dev 페이지에서 데이터 확인 가능.|
 
 # Volume 및 Nrrd
 
