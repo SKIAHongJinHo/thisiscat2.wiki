@@ -40,6 +40,6 @@
 
 # Sensor
 
-* Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4" width=10 style="position: relative; top: 5px;"/>  - 빨간색으로 표시될 때 (Laser 에러)
+* Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  style="width:10px; position: relative; top:5px;"/>  - 빨간색으로 표시될 때 (Laser 에러)
   * 센서 앞에 장애물이 있는지 확인한다.
 
