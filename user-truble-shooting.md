@@ -10,6 +10,7 @@
   * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
   * 주변 조명을 밝게 하여 'Indoor Calibration Target'이 보다 잘 인식되도록 한다.
   * 디바이스를 너무 빠르게 이동하지 않도록 한다.
+
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
 
 
