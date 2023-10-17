@@ -18,12 +18,12 @@
 * Scan이 상하좌우가 아닌 다른 부분이 맞지 않는 경우
 * “Place the target in the center of the screen." 문구가 뜨는 경우
   * Calibration폴더 안의 ‘Calibration’ App을 실행한다.
-    1. 물음표 아이콘을 누른다.
-    2. ‘Preform refinement’를 누른다.
-    3. 화면을 왼쪽에서 오른쪽으로 넘겨가며 진행한다.
-    4. ‘Start refinement’를 누른다.
-    5. Depth calibration을 진행한다.
-    6. Calibration이 끝나면 save refinement를 누른다.
+    * 물음표 아이콘을 누른다.
+    * ‘Preform refinement’를 누른다.
+    * 화면을 왼쪽에서 오른쪽으로 넘겨가며 진행한다.
+    * ‘Start refinement’를 누른다.
+    * Depth calibration을 진행한다.
+    * Calibration이 끝나면 save refinement를 누른다.
 
 
 
