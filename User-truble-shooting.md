@@ -74,7 +74,7 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
   * ‘AR 스캔 절차’를 다시 수행한다
 
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/8d118f17-6045-4aac-a456-203927bb688c)
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b578558c-fe62-41fc-8291-8e8dd4df477b)
 
 ---
 
