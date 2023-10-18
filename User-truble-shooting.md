@@ -72,8 +72,26 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 * ‘AR Tracking lost’ 이후 정합이 틀어진 경우
 
-  * Scene이 다시 대상에 맞을 때까지 대상으로부터 디바이스를 멀리 한다. (40cm 이상, 150cm 이하 권장)
+  * ‘AR 스캔 절차’를 다시 수행한다
 
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/8d118f17-6045-4aac-a456-203927bb688c)
+
+---
+
+* SKIA App 업데이트 이후 성능저하 등 정상 작동이 안 되는 경우 
+  * Calibration 폴더 내의 ‘Structure App’을 실행한다.
+  * ⓘ 아이콘 을 클릭하여 정보를 확인한다.
+  * Firmware Version을 확인하고 업데이트가 있을 경우 업데이트를 한다.
+
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/7ad80ff3-cf38-4c1d-b99c-18ae3fc6ce46)
+
+---
+
+* 앱 실행 시 ‘Developer Mode Required’ 라는 경고 문구가 나오는 경우
+  * Developer Mode를 켜준다.
+  * ‘Settings’  ‘Privacy & Security’  ‘Developer Mode’  On
+
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/65ecdec0-bb6d-49de-9fc3-9e82a21c4392)
 
 
 
