@@ -89,7 +89,7 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 * 앱 실행 시 ‘Developer Mode Required’ 라는 경고 문구가 나오는 경우
   * Developer Mode를 켜준다.
-  * ‘Settings’  ‘Privacy & Security’  ‘Developer Mode’  On
+  * ‘Settings’ -> ‘Privacy & Security’ -> ‘Developer Mode’ -> On
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/65ecdec0-bb6d-49de-9fc3-9e82a21c4392)
 
