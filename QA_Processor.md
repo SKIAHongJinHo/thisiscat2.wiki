@@ -16,3 +16,10 @@
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231003|Skin을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제|Eraser로 Skin 일부분 삭제 후 종료 후 해당 파일 연 다음 Show AR 클릭 후 download(캐시 폴더)로 가서 SKIN.obj에 정상적으로 반영됐는지 확인.|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |홍진호|20230928|nrrd 파일에 확장을 위해 Color값을 포함 하기 위해 리팩토링|Dicom File을 신규로 올린다음 Label,Skin,Bone을 생성한 다음 캐시폴더의 nrrd 파일을 열어 Label(3~7),Skin(1),Bone(2) 의 segValue 및 Color값이 저장하는지 확인한 다음 Processor에서 Server Upload, Show AR , Segmentation을 사용해본다. |[#122](https://github.com/dev-skia/mars-processor/issues/122)|
+
+# Etc
+
+관련 이슈 : [#140](https://github.com/dev-skia/mars-processor/issues/140)
+
+|윤건택|20231016|packages.config에 필요한 Dll이 누락되어 있어 file not found 문제 발생 | `72763df` Commit에서 실행한후 file not found 문제가 발생하는지 확인.|[#140](https://github.com/dev-skia/mars-processor/issues/140)|
+
