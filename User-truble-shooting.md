@@ -68,6 +68,12 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/36030f59-e225-4062-bc59-913a11699188)
 
+---
+
+* ‘AR Tracking lost’ 이후 정합이 틀어진 경우
+
+  * Scene이 다시 대상에 맞을 때까지 대상으로부터 디바이스를 멀리 한다. (40cm 이상, 150cm 이하 권장)
+
 
 
 
