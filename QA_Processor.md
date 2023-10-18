@@ -21,5 +21,5 @@
 
 관련 이슈 : [#140](https://github.com/dev-skia/mars-processor/issues/140)
 
-|윤건택|20231016|packages.config에 필요한 Dll이 누락되어 있어 file not found 문제 발생 | `72763df` Commit에서 실행한후 file not found 문제가 발생하는지 확인.|[#140](https://github.com/dev-skia/mars-processor/issues/140)|
+|윤건택|20231016|packages.config에 필요한 Dll이 누락되어 있어 file not found 문제 발생 | 72763df Commit에서 실행한후 file not found 문제가 발생하는지 확인.|[#140](https://github.com/dev-skia/mars-processor/issues/140)|
 
