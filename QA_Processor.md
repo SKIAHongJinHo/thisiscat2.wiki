@@ -18,9 +18,12 @@
 |홍진호|20230928|nrrd 파일에 확장을 위해 Color값을 포함 하기 위해 리팩토링|Dicom File을 신규로 올린다음 Label,Skin,Bone을 생성한 다음 캐시폴더의 nrrd 파일을 열어 Label(3~7),Skin(1),Bone(2) 의 segValue 및 Color값이 저장하는지 확인한 다음 Processor에서 Server Upload, Show AR , Segmentation을 사용해본다. |[#122](https://github.com/dev-skia/mars-processor/issues/122)|
 
 # UI
+
+관련 이슈 : [#150](https://github.com/dev-skia/mars-processor/pull/150)
+
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
-|홍진호|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경||[#150](https://github.com/dev-skia/mars-processor/pull/150)|
+|홍진호|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
 
 # Etc
 
