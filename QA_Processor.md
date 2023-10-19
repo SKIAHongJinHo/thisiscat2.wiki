@@ -25,6 +25,12 @@
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
 
+# Config
+
+|작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
+|--------|---|---|--------------------------------------|---|
+|홍진호|20231005| app에서 병변 모드가 on / off 두 가지로 볼수있게 skinProjection을 설정할수있도록 변경| Config 파일에서 LabelMeshDefaultSkinProjection 을 설정하여 /v2/Mars/ArFile/{arFileId} 함수를 실행후 적용됬는지 확인|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
+
 # Etc
 
 관련 이슈 : [#140](https://github.com/dev-skia/mars-processor/issues/140)
