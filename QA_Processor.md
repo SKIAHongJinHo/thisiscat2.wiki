@@ -29,7 +29,7 @@
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
-|홍진호|20231005| app에서 병변 모드가 on / off 두 가지로 볼수있게 skinProjection을 설정할수있도록 변경| Config 파일에서 LabelMeshDefaultSkinProjection 을 설정하여 /v2/Mars/ArFile/{arFileId} 함수를 실행후 적용됬는지 확인|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
+|홍진호|20231005| app에서 병변 모드가 on / off 두 가지로 볼 수 있게 skin Projection을 설정할 수 있도록 변경 | Config 파일에서 LabelMeshDefaultSkinProjection 을 설정하여 /v2/Mars/ArFile/{arFileId} 함수를 실행후 적용됬는지 확인|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
 
 # Etc
 
