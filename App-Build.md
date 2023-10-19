@@ -3,7 +3,7 @@
 3. Xcode 실행 후 상단 메뉴에서 Mars로 설정 및 올바른 Ipad와 연결 
 4. [ Command + R ]를 눌러 Build
 
-![20231019_163543](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ecf8d82e-fb4d-4df2-9080-906b8eb472ab)
+![20231019_163543](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ffe7938f-4ee6-457f-a3b6-ea38b2d9b283)
 
 ![20231019_163558](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/9504e670-1183-42ee-a2ff-3b13811ec57a)
 
