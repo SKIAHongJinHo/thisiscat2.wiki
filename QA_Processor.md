@@ -26,7 +26,7 @@
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
 |홍진호|20231016|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
-
+|이효석|20230901|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
 
 # Config
 
@@ -42,5 +42,5 @@
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
 |윤건택|20231016|packages.config 에 필요한 DLL 이 누락되어 있어 file not found 문제 발생 | Commit 72763df 에서 실행한 후 file not found 문제가 발생하는지 확인.|[#140](https://github.com/dev-skia/mars-processor/issues/140)|
-|이효석|20230901|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
+
 
