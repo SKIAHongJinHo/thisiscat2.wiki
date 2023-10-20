@@ -1,8 +1,5 @@
 # Server Upload
 
-관련 이슈 : [#118](https://github.com/dev-skia/mars-processor/issues/118), [#144](https://github.com/dev-skia/mars-processor/issues/144)
-
-
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231013|Server Upload 실패시 알림이 필요함. |Upload중에 서버 연결을 끊어서 경고 알림이 뜨는지 확인|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
@@ -10,8 +7,6 @@
 |나승원|20230831| Processor 실행 중에 발생한 Crash Log를 분석해서 서버에 업로드가 필요| Processor 실행 중 Crash를 발생시키고 해당 Log가 서버에 업로드되는지 확인|[#34](https://github.com/dev-skia/mars-processor/issues/34)|
 
 # Volume 및 Nrrd
-
-관련 이슈 : [#130](https://github.com/dev-skia/mars-processor/issues/130), [#122](https://github.com/dev-skia/mars-processor/issues/122) , [#3](https://github.com/dev-skia/mars-processor/issues/3)
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
@@ -21,8 +16,6 @@
 |홍진호|20230831| Lable Clear 시 비효율적인 UpdateRoi 구조 개선| Dicom 데이터를 연 다음 Label을 그린 다음 Label Clear 수행 후 Crash 나는지 확인|[#48](https://github.com/dev-skia/mars-processor/issues/48)|
 
 # UI
-
-관련 이슈 : [#150](https://github.com/dev-skia/mars-processor/pull/150)
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
@@ -39,8 +32,6 @@
 |나승원|20230908| Updator를 통해 실행하지 않았을 때 이를 실행할 필요가 생김. | Processor를 빌드한후 DefaultSetting.json 파일을 생성한 후 RequiredParentProcess에 Update&Run.exe , RequiredArgument에 skia를 작성하여 저장한 다음 앱이 실행되는지 확인. |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
 
 # Etc
-
-관련 이슈 : [#140](https://github.com/dev-skia/mars-processor/issues/140)
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
