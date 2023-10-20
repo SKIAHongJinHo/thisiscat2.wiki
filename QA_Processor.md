@@ -25,7 +25,7 @@
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
-|홍진호|20231016|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경|이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
+|홍진호|20231016|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
 
 
 # Config
