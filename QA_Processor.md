@@ -4,6 +4,7 @@
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231013|Server Upload 실패시 알림이 필요함. |Upload중에 서버 연결을 끊어서 경고 알림이 뜨는지 확인|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |홍진호|20231013|Bone Segmentation 후 Server로 Upload가 안됨. | Skin을 Eraser로 최대한 지우고 Bone Auto Segementation 기능 사용후 Server Upload가 성공 및 dev 페이지에서 데이터 확인 가능.|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
+|홍진호|20231020|AR 데이터를 서버에 업로드하지 않은 상황에서 AR data is already uploaded 알림이 뜨는 문제 | Processor에서 UPLOADED 표시 안 돼 있는 데이터 열 다음 segmentation 후 server upload 버튼 클릭 후 알림이 안 뜨는지 확인 |[#141](https://github.com/dev-skia/mars-processor/issues/141)|
 |나승원|20230831| Processor 실행 중에 발생한 Crash Log를 분석해서 서버에 업로드가 필요| Processor 실행 중 Crash를 발생시키고 해당 Log가 서버에 업로드되는지 확인|[#34](https://github.com/dev-skia/mars-processor/issues/34)|
 
 # Volume 및 Nrrd
