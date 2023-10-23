@@ -1,31 +1,31 @@
 # Calibration
 
-* Calibration시 상하 방향이 크게 맞지 않는 경우
-  * 고급 설정의 수동 Calibration을 통해 조정을 한 후, Standard Calibration을 진행
+* Calibration 시 상하 방향이 크게 맞지 않는 경우
+  * 고급 설정의 수동 Calibration 을 통해 조정을 한 후, Standard Calibration 을 진행
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a7840aca-ccf4-434e-ae0d-13dcc5c707ab)
 
 ---
 
-* Scene Quality가 낮아 'Advice: Try to find a more messy, or complex-looking area
+* Scene Quality 가 낮아 'Advice: Try to find a more messy, or complex-looking area
   * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
-  * 주변 조명을 밝게 하여 'Indoor Calibration Target'이 보다 잘 인식되도록 한다.
+  * 주변 조명을 밝게 하여 'Indoor Calibration Target' 이 보다 잘 인식되도록 한다.
   * 디바이스를 너무 빠르게 이동하지 않도록 한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
 
 ---
 
-* Scan이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or “Place the target in the center of the screen." 문구가 뜨는 경우
-  * Calibration폴더 안의 ‘Calibration’ App을 실행한다.
+* Scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or “Place the target in the center of the screen." 문구가 뜨는 경우
+  * Calibration 폴더 안의 ‘Calibration’ App 을 실행한다.
     * 물음표 아이콘을 누른다.
-    * ‘Preform refinement’를 누른다.
+    * ‘Preform refinement’ 를 누른다.
     * 화면을 왼쪽에서 오른쪽으로 넘겨가며 진행한다.
-    * ‘Start refinement’를 누른다.
-    * Depth calibration을 진행한다.
-    * Calibration이 끝나면 save refinement를 누른다.
+    * ‘Start refinement’ 를 누른다.
+    * Depth calibration 을 진행한다.
+    * Calibration 이 끝나면 save refinement를 누른다.
 
-  * 장기간 사용하다 보면 depth calibration의 오차가 발생할 수 있으며 해당 사진과 같다.
+  * 장기간 사용하다 보면 depth calibration 의 오차가 발생할 수 있으며 해당 사진과 같다.
   * 해당 사진과 같이 평평한 벽에서 1.2m (4ft) 거리를 두고 진행한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/62aa5fb9-4ecc-4938-958b-39c8ea487b6e)
@@ -78,10 +78,8 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 ---
 
-* AR 스캔 중 ‘STTracker received varying color exposure but the...’ 라는 메시지가 뜰때
-  * 오른쪽에 
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b7ba96c5-9de1-4b38-a532-a0c3e42da64a)
- 버튼을 누르고 처음부터 다시 스캔 진행
+* AR 스캔 중 ‘STTracker received varying color exposure but the...’ 라는 메시지가 뜰 때
+  * 오른쪽에 카메라 버튼을 누르고 처음부터 다시 스캔 진행
 
 ![IMG_1150](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/1394823e-4909-477c-bf00-c4cf242ffcc0)
 
@@ -89,16 +87,16 @@ Scene : AR 스캔 성공 시 생성되는 영역
 ---
 
 * SKIA App 업데이트 이후 성능저하 등 정상 작동이 안 되는 경우 
-  * Calibration 폴더 내의 ‘Structure App’을 실행한다.
+  * Calibration 폴더 내의 ‘Structure App’ 을 실행한다.
   * ⓘ 아이콘 을 클릭하여 정보를 확인한다.
-  * Firmware Version을 확인하고 업데이트가 있을 경우 업데이트를 한다.
+  * Firmware Version 을 확인하고 업데이트가 있을 경우 업데이트를 한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/7ad80ff3-cf38-4c1d-b99c-18ae3fc6ce46)
 
 ---
 
 * 앱 실행 시 ‘Developer Mode Required’ 라는 경고 문구가 나오는 경우
-  * Developer Mode를 켜준다.
+  * Developer Mode 를 켜준다.
   * ‘Settings’ -> ‘Privacy & Security’ -> ‘Developer Mode’ -> On
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/65ecdec0-bb6d-49de-9fc3-9e82a21c4392)
