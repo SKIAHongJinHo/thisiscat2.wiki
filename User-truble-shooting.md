@@ -80,7 +80,7 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 * AR 스캔 중 ‘STTracker received varying color exposure but the...’ 라는 메시지가 뜰때
   * 오른쪽에 
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/622de7b1-c247-40bc-b024-20963907d451)
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b7ba96c5-9de1-4b38-a532-a0c3e42da64a)
  버튼을 누르고 처음부터 다시 스캔 진행
 
 ![IMG_1150](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/1394823e-4909-477c-bf00-c4cf242ffcc0)
