@@ -78,6 +78,13 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 ---
 
+* AR 스캔 중 ‘STTracker received varying color exposure but the...’ 라는 메시지가 뜰때
+  * 오른쪽에 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/78e1db82-11e3-4de2-b83d-6460ea1d0742) 버튼을 누르고 처음부터 다시 스캔 진행
+
+
+
+---
+
 * SKIA App 업데이트 이후 성능저하 등 정상 작동이 안 되는 경우 
   * Calibration 폴더 내의 ‘Structure App’을 실행한다.
   * ⓘ 아이콘 을 클릭하여 정보를 확인한다.
