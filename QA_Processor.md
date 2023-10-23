@@ -33,7 +33,10 @@
 |나승원|20230908| Updator를 통해 실행하지 않았을 때 이를 실행할 필요가 생김. | Processor를 빌드한후 DefaultSetting.json 파일을 생성한 후 RequiredParentProcess에 Update&Run.exe , RequiredArgument에 skia를 작성하여 저장한 다음 앱이 실행되는지 확인. |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
 
 # Network
-|윤건택|20230811|서버에서 Jwt authentication header를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion)을 Jwt 없이 호출하면 401 status message가 발생하던 문제 수정 | Commit 72763df 에서 실행한 후 file not found 문제가 발생하는지 확인.|[#76](https://github.com/dev-skia/mars-processor/issues/76)|
+
+|작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
+|--------|---|---|--------------------------------------|---|
+|윤건택|20230811|서버에서 Jwt authentication header를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion)을 Jwt 없이 호출하면 401 status message가 발생하던 문제 수정 |AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion) 호출한 다음 Crash Log나 status message ( 200 )을 확인. |[#76](https://github.com/dev-skia/mars-processor/issues/76)|
 
 # Etc
 
