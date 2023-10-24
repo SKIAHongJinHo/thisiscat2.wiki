@@ -2,17 +2,18 @@
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
-|홍진호|20231013|Server Upload 실패시 알림이 필요함. |Upload중에 서버 연결을 끊어서 경고 알림이 뜨는지 확인|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
-|홍진호|20231013|Bone Segmentation 후 Server로 Upload가 안됨. | Skin을 Eraser로 최대한 지우고 Bone Auto Segementation 기능 사용후 Server Upload가 성공 및 dev 페이지에서 데이터 확인 가능.|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
+|홍진호|20231013|Server Upload 실패시 알림이 필요함. |Upload 중에 서버 연결을 끊어서 경고 알림이 뜨는지 확인|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
+|홍진호|20231013|Bone Segmentation 후 Server 로 Upload 가 안됨. | Skin을 Eraser로 최대한 지우고 Bone Auto Segementation 기능 사용후 Server Upload가 성공 및 dev 페이지에서 데이터 확인 가능.|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
 |홍진호|20231020|AR 데이터를 서버에 업로드하지 않은 상황에서 AR data is already uploaded 알림이 뜨는 문제 | Processor에서 UPLOADED 표시 안 돼 있는 데이터를 연 다음 segmentation 후 server upload 버튼 클릭 후 알림이 안 뜨는지 확인 |[#141](https://github.com/dev-skia/mars-processor/issues/141)|
-|나승원|20230831| Processor 실행 중에 발생한 Crash Log를 분석해서 서버에 업로드가 필요| Processor 실행 중 Crash를 발생시키고 해당 Log가 서버에 업로드되는지 확인(dev page로 확인 가능) |[#34](https://github.com/dev-skia/mars-processor/issues/34)|
+|나승원|20230831| Processor 실행 중에 발생한 Crash Log 를 분석해서 서버에 업로드가 필요| Processor 실행 중 Crash 를 발생시키고 해당 Log가 서버에 업로드되는지 확인
+( dev page 로 확인 가능) |[#34](https://github.com/dev-skia/mars-processor/issues/34)|
 
 # Volume 및 Nrrd
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
-|홍진호|20231003|Skin을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제|Eraser로 Skin 일부분 삭제 후 종료 후 해당 파일 연 다음 Show AR 클릭 후 download(캐시 폴더)로 가서 SKIN.obj에 정상적으로 반영됐는지 확인.|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
-|홍진호|20230928|nrrd 파일에 확장을 위해 Color값을 포함 하기 위해 리팩토링|Dicom File을 신규로 올린다음 Label,Skin,Bone을 생성한 다음 캐시폴더의 nrrd 파일을 열어 Label(3~7),Skin(1),Bone(2) 의 segValue 및 Color값이 저장하는지 확인한 다음 Processor에서 Server Upload, Show AR , Segmentation을 사용해본다. |[#122](https://github.com/dev-skia/mars-processor/issues/122)|
+|홍진호|20231003| Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제| Eraser 로 Skin 일부분 삭제 후 종료 후 해당 파일 연 다음 Show AR 클릭 후 download (캐시 폴더)로 가서 SKIN.obj 에 정상적으로 반영됐는지 확인.|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
+|홍진호|20230928| nrrd 파일에 확장을 위해 Color 값을 포함 하기 위해 리팩토링 | Dicom File 을 신규로 올린 다음 Label,Skin,Bone을 생성한 다음 캐시 폴더의 nrrd 파일을 열어 Label(3~7),Skin(1),Bone(2) 의 segValue 및 Color값이 저장하는지 확인한 다음 Processor에서 Server Upload, Show AR , Segmentation을 사용해본다. |[#122](https://github.com/dev-skia/mars-processor/issues/122)|
 |홍진호|20230925|상단 메뉴바의 logout을 이용하는 경우 Slice View와 3D View에 남아있던 데이터들을 Clear 해주는 기능 구현| Dicom 파일을 Patinet List에서 연 다음 Segmentation Tool로 Label 생성후 상단 메뉴의 Logout을 이용하여 데이터 Clear 되는지 확인 -> 다시 로그인 후 Patinet List로 아무 Dicom을 연다음 정상적으로 Load하는지 확인|[#3](https://github.com/dev-skia/mars-processor/issues/3)|
 |홍진호|20230831| Lable Clear 시 비효율적인 UpdateRoi 구조 개선| Dicom 데이터를 연 다음 Label을 그린 다음 Label Clear 수행 후 Crash 나는지 확인|[#48](https://github.com/dev-skia/mars-processor/issues/48)|
 |나승원|20230912| 한글 encoding 사용 시 nrrd header가 비정상적으로 커지는 문제 발생. | Processor에서 AR File 생성 및 업로드 시 5초 이상의 시간이 걸리는지 확인 및 nrrd 파일 용량이 30mb를 넘는지 확인. |[#113](https://github.com/dev-skia/mars-processor/issues/113) |
