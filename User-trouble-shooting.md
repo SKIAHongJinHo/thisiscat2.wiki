@@ -1,4 +1,4 @@
-[<font size="5">Calibration</font>](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration)
+<font size="5">Calibration</font>
 
 
 
