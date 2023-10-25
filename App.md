@@ -7,8 +7,7 @@
 
 ---
 
-## (1)
-* ‘AR 모드’ 클릭 시 카메라가 안 뜨는 문제
+## (1) ‘AR 모드’ 클릭 시 카메라가 안 뜨는 문제
   * iPad의 우측 상단부에서, 위에서 아래 방향으로 드래그하여 탭을 열어 밝기를 조절한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/d1391a95-a9a0-4089-b468-fcae582d8394)
