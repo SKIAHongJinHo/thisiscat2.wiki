@@ -4,7 +4,8 @@
 
 [(3) ‘AR Tracking lost’ 이후 정합이 틀어진 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#3-ar-tracking-lost-%EC%9D%B4%ED%9B%84-%EC%A0%95%ED%95%A9%EC%9D%B4-%ED%8B%80%EC%96%B4%EC%A7%84-%EA%B2%BD%EC%9A%B0)
 
-[(4)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#4)
+[(4) AR 스캔 중 ‘STTracker received varying color exposure but the...’ 라는 메시지가 뜰 때](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#4-ar-%EC%8A%A4%EC%BA%94-%EC%A4%91-sttracker-received-varying-color-exposure-but-the-%EB%9D%BC%EB%8A%94-%EB%A9%94%EC%8B%9C%EC%A7%80%EA%B0%80-%EB%9C%B0-%EB%95%8C)
+
 [(5)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#5)
 [(6)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#6)
 
