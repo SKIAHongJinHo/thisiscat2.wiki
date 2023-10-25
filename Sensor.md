@@ -1,3 +1,6 @@
+[(1)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#1)
+[(1)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#1)
+[(1)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#1)
 
 ---
 
