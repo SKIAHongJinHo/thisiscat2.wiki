@@ -1,6 +1,6 @@
 # Server Upload
 
-|작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
+|<div width=150>작업자</div>|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
 |홍진호|20231013|Server Upload 실패시 알림이 필요함. |Upload 중에 서버 연결을 끊어서 경고 알림이 뜨는지 확인|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |홍진호|20231013|Bone Segmentation 후 Server 로 Upload 가 안됨.|Skin을 Eraser로 최대한 지우고 Bone Auto Segementation 기능 사용후 Server Upload가 성공 및 dev 페이지에서 데이터 확인 가능.|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
