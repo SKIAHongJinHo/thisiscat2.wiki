@@ -5,17 +5,14 @@
 
 ---
 
-## (1)
-* Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 표시될 때 (Laser 에러)
+## (1) Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 표시될 때 (Laser 에러)
   * 센서 앞에 장애물이 있는지 확인한다.
 
-## (2)
-* Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 천천히 깜빡일 때 (전원 에러)
+## (2) Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 천천히 깜빡일 때 (전원 에러)
   * 배터리를 충전 후 사용해야 한다.
   * 만약 충전 후에도 같은 증상 반복 시 배터리를 교체해야 될 수도 있으므로 support@skia.kr로 문의한다.
 
-## (3)
-* Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 빠르게 깜빡일 때 (CPU 에러)
+## (3) Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 빠르게 깜빡일 때 (CPU 에러)
   * CPU 에러가 있다면 센서를 교체해야 할 수도 있으므로 support@skia.kr로 문의한다.
 
 ## (4)
