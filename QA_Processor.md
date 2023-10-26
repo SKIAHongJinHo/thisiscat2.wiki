@@ -16,7 +16,7 @@
 |20230925|상단 메뉴바의 logout을 이용하는 경우 Slice View와 3D View에 남아있던 데이터들을 Clear 해주는 기능 구현| before : Dicom 파일을 연 상태에서 상단 메뉴바의 logout을 이용하는 경우 Slice View 및 3D View에 데이터가 그대로 남아있음. <br><br> after : Dicom 파일을 Patinet List에서 연 다음 Segmentation Tool로 Label 생성후 상단 메뉴의 Logout을 이용하여 데이터 Clear 되는지 확인 -> 다시 로그인 후 Patinet List로 아무 Dicom을 연다음 정상적으로 Load하는지 확인|[#3](https://github.com/dev-skia/mars-processor/issues/3)|
 |20230831| Lable Clear 시 비효율적인 UpdateRoi 구조 개선| Dicom 데이터를 연 다음 Label을 그린 다음 Label Clear 수행 후 Crash 나는지 확인|[#48](https://github.com/dev-skia/mars-processor/issues/48)|
 |20230912| 한글 encoding 사용 시 nrrd header가 비정상적으로 커지는 문제 발생. | before : Processor에서 AR File 생성 및 업로드 시 5초 이상 걸리고 nrrd 파일 용량이 30mb를 넘는다 <br><br> after : Processor에서 AR File 생성 및 업로드 시 5초 미만의 시간이 걸리고 nrrd 파일 용량이 1mb  미만이다 |[#113](https://github.com/dev-skia/mars-processor/issues/113) |
-|20231020 | [해당 부분](https://github.com/dev-skia/mars-processor/blob/main/Assets/Core/Scripts/VolumeRendering/Volume.cs#L660)에서 Dimension의 x,y가 잘못 설정되어 IndexOutOfRangeException 발생 | Patient ID : `AN_ID_20230628161133` , Series ID : `251` 파일 열어본 후 Crash Log가 남는지 확인  |[#148](https://github.com/dev-skia/mars-processor/issues/148)|
+|20231020 | [해당 부분](https://github.com/dev-skia/mars-processor/blob/main/Assets/Core/Scripts/VolumeRendering/Volume.cs#L660)에서 Dimension의 x,y가 잘못 설정되어 IndexOutOfRangeException 발생 | before : Patient ID : `AN_ID_20230628161133` , Series ID : `251` 파일 열면 Crash Log가 발생 <br><br> after : Patient ID : `AN_ID_20230628161133` , Series ID : `251` 파일 정상적으로 열수있다.   |[#148](https://github.com/dev-skia/mars-processor/issues/148)|
 
 # UI
 
