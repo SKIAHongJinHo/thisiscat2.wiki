@@ -1,5 +1,5 @@
 [(1)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#1-status-led-----%EB%B9%A8%EA%B0%84%EC%83%89%EC%9C%BC%EB%A1%9C-%ED%91%9C%EC%8B%9C%EB%90%A0-%EB%95%8C-laser-%EC%97%90%EB%9F%AC)
-[(2)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#2)
+[(2)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#2-status-led-----%EB%B9%A8%EA%B0%84%EC%83%89%EC%9C%BC%EB%A1%9C-%EC%B2%9C%EC%B2%9C%ED%9E%88-%EA%B9%9C%EB%B9%A1%EC%9D%BC-%EB%95%8C-%EC%A0%84%EC%9B%90-%EC%97%90%EB%9F%AC)
 [(3)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#3)
 [(4)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#4)
 
