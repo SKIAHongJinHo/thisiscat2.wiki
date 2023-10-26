@@ -1,6 +1,6 @@
 [(1)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#1-calibration-%EC%8B%9C-%EC%83%81%ED%95%98-%EB%B0%A9%ED%96%A5%EC%9D%B4-%ED%81%AC%EA%B2%8C-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 [(2)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#2-scene-quality-%EA%B0%80-%EB%82%AE%EC%95%84-advice-try-to-find-a-more-messy-or-complex-looking-area)
-[(3)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#3)
+[(3)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#3-scan-%EC%9D%B4-%EC%83%81%ED%95%98%EC%A2%8C%EC%9A%B0%EA%B0%80-%EC%95%84%EB%8B%8C-%EB%8B%A4%EB%A5%B8-%EB%B6%80%EB%B6%84%EC%9D%B4-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0-or-place-the-target-in-the-center-of-the-screen-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%9C%A8%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 [(4)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#4)
 
 ---
