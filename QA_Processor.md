@@ -23,30 +23,30 @@
 
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
-|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
-|20231016|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
-|20230901|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
-|20230720|마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 계속 표시됨. | 마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 사라지는지 확인|[#5](https://github.com/dev-skia/mars-processor/issues/5)|
+|2023.10.16|Breast버전으로 설정된 아이콘, 로고 이미지 변경| before : <br>Setting Popup 및 메인 로고 이미지 확증 임상 버전으로 설정 <br><br> after : <br>Setting Popup 및 메인 로고 이미지 SKIA-Face 버전을 기본으로 설정|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
+|2023.10.16|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
+|2023.09.01|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
+|2023.07.20|마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 계속 표시됨. | 마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 사라지는지 확인|[#5](https://github.com/dev-skia/mars-processor/issues/5)|
 
 # Config
 
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
-|20231005| app에서 병변 모드가 on / off 두 가지로 볼 수 있게 skin Projection을 설정할 수 있도록 변경 | before : <br>LabelMeshDefaultSkinProjection 관련된 설정을 불가. <br><br> after : <br>Processor에서  Config 파일에서 LabelMeshDefaultSkinProjection 을 설정하여 /v2/Mars/ArFile/{arFileId} 함수를 실행후 적용됬는지 확인|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
-|20230908| Updator를 통해 실행하지 않았을 때 이를 실행할 필요가 생김. | before : <br>Processor를 빌드한 후 버전관리 기능이 없음. <br><br> after : <br>Processor를 빌드한후 DefaultSetting.json 파일을 생성한 후 RequiredParentProcess에 Update&Run.exe , RequiredArgument에 skia를 작성하여 저장한 다음 Update&Run.exe와 SKIA Processor.exe를 실행 및 버전 체크 수행. |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
+|2023.10.05| app에서 병변 모드가 on / off 두 가지로 볼 수 있게 skin Projection을 설정할 수 있도록 변경 | before : <br>LabelMeshDefaultSkinProjection 관련된 설정을 불가. <br><br> after : <br>Processor에서  Config 파일에서 LabelMeshDefaultSkinProjection 을 설정하여 /v2/Mars/ArFile/{arFileId} 함수를 실행후 적용됬는지 확인|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
+|2023.09.08| Updator를 통해 실행하지 않았을 때 이를 실행할 필요가 생김. | before : <br>Processor를 빌드한 후 버전관리 기능이 없음. <br><br> after : <br>Processor를 빌드한후 DefaultSetting.json 파일을 생성한 후 RequiredParentProcess에 Update&Run.exe , RequiredArgument에 skia를 작성하여 저장한 다음 Update&Run.exe와 SKIA Processor.exe를 실행 및 버전 체크 수행. |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
 
 # Network
 
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
-|20230811|서버에서 Jwt authentication header를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion)을 Jwt 없이 호출하면 401 status message가 발생하던 문제 수정 |AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion) 호출한 다음 Crash Log나 status message ( 200 )을 확인. |[#76](https://github.com/dev-skia/mars-processor/issues/76)|
+|2023.08.11|서버에서 Jwt authentication header를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion)을 Jwt 없이 호출하면 401 status message가 발생하던 문제 수정 |AllowAnonymous API 들을 호출하는 함수들(SignIn, GetVersion) 호출한 다음 Crash Log나 status message ( 200 )을 확인. |[#76](https://github.com/dev-skia/mars-processor/issues/76)|
 
 # Etc
 
 |작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
-|윤건택|20231016|packages.config 에 필요한 DLL 이 누락되어 있어 file not found 문제 발생 | Commit 72763df 에서 실행한 후 file not found 문제가 발생하는지 확인.|[#140](https://github.com/dev-skia/mars-processor/issues/140)|
-|심현희|20230718| 환자 데이터 로드 전에 ToolBar, Slice View , 3D View 선택 못 하게 처리가 필요 | 환자 데이터 로드 전에 ToolBar, Slice View , 3D View의 모든 버튼 클릭한 후 안 작동하는지 확인 |[#2](https://github.com/dev-skia/mars-processor/issues/2)|
-|윤건택|20230803| MarsProcessor.json파일의 내용이 들여쓰기가 되지 않아 가독성이 안 좋음 |  MarsProcessor.json의 key:value 값을 수정하면서 반영되는지 확인, Configurations.cs의 localConfig의 Default 값을 수정하면서 적용이 되는지 확인.|[#6](https://github.com/dev-skia/mars-processor/issues/6)| 
+|윤건택|2023.10.16|packages.config 에 필요한 DLL 이 누락되어 있어 file not found 문제 발생 | Commit 72763df 에서 실행한 후 file not found 문제가 발생하는지 확인.|[#140](https://github.com/dev-skia/mars-processor/issues/140)|
+|심현희|2023.07.18| 환자 데이터 로드 전에 ToolBar, Slice View , 3D View 선택 못 하게 처리가 필요 | 환자 데이터 로드 전에 ToolBar, Slice View , 3D View의 모든 버튼 클릭한 후 안 작동하는지 확인 |[#2](https://github.com/dev-skia/mars-processor/issues/2)|
+|윤건택|2023.08.03| MarsProcessor.json파일의 내용이 들여쓰기가 되지 않아 가독성이 안 좋음 |  MarsProcessor.json의 key:value 값을 수정하면서 반영되는지 확인, Configurations.cs의 localConfig의 Default 값을 수정하면서 적용이 되는지 확인.|[#6](https://github.com/dev-skia/mars-processor/issues/6)| 
 
 
