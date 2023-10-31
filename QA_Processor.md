@@ -24,9 +24,9 @@
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
 |2023.10.16|Breast버전으로 설정된 아이콘, 로고 이미지 변경| before : <br>Setting Popup 및 메인 로고 이미지 확증 임상 버전으로 설정 <br><br> after : <br>Setting Popup 및 메인 로고 이미지 SKIA-Face 버전을 기본으로 설정|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
-|2023.10.16|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
-|2023.09.01|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
-|2023.07.20|마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 계속 표시됨. | 마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 사라지는지 확인|[#5](https://github.com/dev-skia/mars-processor/issues/5)|
+|2023.10.16|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경|before : <br>Label List에 Clear Text 버튼 및 Auto Segementation 버튼 ToolBar에 위치<br><br> after : <br>Label List의 아이콘 변경(Clear ,Auto Segmentation), Label Clear Alert 추가 |[#92](https://github.com/dev-skia/mars-processor/issues/92)|
+|2023.09.01|lesion -> Label로 용어 변경. | before : <br>Lesion List,<br>Hotkey List Popup ( Live Wire , Magic Wand , ROI Sphere의 Detail 문구 중 lesion ) <br><br> after : <br>Lesion List -> Label List ,<br>Hotkey List Popup ( Live Wire , Magic Wand , ROI Sphere의 Detail 문구 중 lesion -> label로 수정 ),<br>설정으로 임상 버전과 일반 버전으로 변경|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
+|2023.07.20|마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 계속 표시됨. | before : <br>마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 출력 <br><br>  after : <br>마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 사라짐. |[#5](https://github.com/dev-skia/mars-processor/issues/5)|
 
 # Config
 
