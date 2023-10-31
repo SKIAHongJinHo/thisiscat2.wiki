@@ -3,10 +3,14 @@
 3. Xcode 실행 후 상단 메뉴에서 Mars로 설정 및 올바른 Ipad와 연결 
 4. [ Command + R ]를 눌러 Build
 
-![20231019_163543](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ffe7938f-4ee6-457f-a3b6-ea38b2d9b283)
+<img width="1280" alt="Screenshot 2023-10-30 at 11 49 14 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/463425bc-fd6b-4d5d-9844-1f4bff424d13">
 
-![20231019_163558](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/9504e670-1183-42ee-a2ff-3b13811ec57a)
+<img width="1280" alt="Screenshot 2023-10-30 at 11 49 35 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/0a4816f0-43c9-47cf-9e60-63f56dd58e6d">
 
-![20231019_163706](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2da05e59-0f26-4675-890f-d9cfd961f683)
+<img width="1280" alt="Screenshot 2023-10-30 at 11 49 40 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/3294faf7-77bf-40bf-bbde-691e10450493">
 
-![20231019_163832](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b1a75c85-bc69-43aa-ab76-23ac78852a56)
+<img width="1280" alt="Screenshot 2023-10-30 at 11 49 55 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/8206eb58-ef9e-48c9-bcaf-927711a4810d">
+
+<img width="1280" alt="Screenshot 2023-10-30 at 11 50 04 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b09adf74-70f0-4bf8-8522-0cae7a3360a6">
+
+<img width="1280" alt="Screenshot 2023-10-30 at 11 50 09 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/14d94260-e425-44a2-8890-c8268502d57d">
