@@ -21,12 +21,12 @@
 
 # UI
 
-|작업자|수정 일자|문제 상황|테스트 절차|관련 이슈|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |--------|---|---|--------------------------------------|---|
-|홍진호|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
-|홍진호|20231016|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
-|이효석|20230901|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
-|홍진호|20230720|마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 계속 표시됨. | 마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 사라지는지 확인|[#5](https://github.com/dev-skia/mars-processor/issues/5)|
+|20231016|Breast버전으로 설정된 아이콘, 로고 이미지 변경|이슈에 작성된 이미지 확인|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
+|20231016|확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI&UX 변경| 이슈에 Lesion List 변경된 UI&UX 확인.|[#92](https://github.com/dev-skia/mars-processor/issues/92)|
+|20230901|lesion -> Label로 용어 변경. | Lesion List와 HotkeyList Popup에 lesion -> Label로 용어 변경이 됐는지 확인|[#91](https://github.com/dev-skia/mars-processor/issues/91)|
+|20230720|마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 계속 표시됨. | 마우스 포인터가 view를 벗어날시 brush 및 eraser preview가 사라지는지 확인|[#5](https://github.com/dev-skia/mars-processor/issues/5)|
 
 # Config
 
