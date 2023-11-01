@@ -11,6 +11,7 @@
 <details>
 <summary>AR</summary>
 <div markdown="1">
+
 - [(1) "AR 모드" 클릭 시 카메라가 안 뜨는 문제](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#1-ar-%EB%AA%A8%EB%93%9C-%ED%81%B4%EB%A6%AD-%EC%8B%9C-%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%80-%EC%95%88-%EB%9C%A8%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [(2) 스캔 후, "AR Tracking lost" 또는 "Keep at least 40cm away from patient. Too close!" 이라는 문구가 나타나는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#2-%EC%8A%A4%EC%BA%94-%ED%9B%84-ar-tracking-lost-%EB%98%90%EB%8A%94-keep-at-least-40cm-away-from-patient-too-close-%EC%9D%B4%EB%9D%BC%EB%8A%94-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 - [(3) "AR Tracking lost" 이후 정합이 틀어진 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#3-ar-tracking-lost-%EC%9D%B4%ED%9B%84-%EC%A0%95%ED%95%A9%EC%9D%B4-%ED%8B%80%EC%96%B4%EC%A7%84-%EA%B2%BD%EC%9A%B0)
