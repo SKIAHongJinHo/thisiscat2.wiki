@@ -21,8 +21,6 @@
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
 
----
-
 ### (3) scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우
   * calibration 폴더 안의 ‘Calibration’ App 을 실행한다.
     * 물음표 아이콘을 누른다.
@@ -36,8 +34,6 @@
   * 해당 사진과 같이 평평한 벽에서 1.2m (4ft) 거리를 두고 진행한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/62aa5fb9-4ecc-4938-958b-39c8ea487b6e)
-
----
 
 ### (4) "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우
   *  디바이스 뒤편의 케이블을 연결한다.
