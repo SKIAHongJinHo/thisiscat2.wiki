@@ -14,7 +14,7 @@
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a7840aca-ccf4-434e-ae0d-13dcc5c707ab)
 
-### (2) scene quality 가 낮아 'Advice: Try to find a more messy, or complex-looking area'
+### (2) scene quality 가 낮아 "Advice: Try to find a more messy, or complex-looking area"
   * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
   * 주변 조명을 밝게 하여 'Indoor Calibration Target' 이 보다 잘 인식되도록 한다.
   * 디바이스를 너무 빠르게 이동하지 않도록 한다.
@@ -23,7 +23,7 @@
 
 ---
 
-### (3) scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or “Place the target in the center of the screen." 문구가 뜨는 경우
+### (3) scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우
   * calibration 폴더 안의 ‘Calibration’ App 을 실행한다.
     * 물음표 아이콘을 누른다.
     * ‘Preform refinement’ 를 누른다.
