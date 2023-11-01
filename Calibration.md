@@ -39,7 +39,7 @@
 
 ---
 
-### (4) ‘Scanner’ 앱 실행 후  ‘Please connect Structure Sensor.’  라는 문구가 나타나는 경우
+### (4) "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우
   *  디바이스 뒤편의 케이블을 연결한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ee7ab6e8-d180-4033-9e39-84cbc6b3d183)
