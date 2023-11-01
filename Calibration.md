@@ -4,6 +4,7 @@
 [(4)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#4-scanner-%EC%95%B1-%EC%8B%A4%ED%96%89-%ED%9B%84--please-connect-structure-sensor--%EB%9D%BC%EB%8A%94-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
 ---
+---
 
 ### (1) Calibration 시 상하 방향이 크게 맞지 않는 경우
   * 고급 설정의 수동 Calibration 을 통해 조정을 한 후, Standard Calibration 을 진행
