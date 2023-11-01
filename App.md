@@ -6,6 +6,7 @@
 [(6)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#6-%EC%95%B1-%EC%8B%A4%ED%96%89-%EC%8B%9C-developer-mode-required-%EB%9D%BC%EB%8A%94-%EA%B2%BD%EA%B3%A0-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%EC%98%A4%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
 ---
+---
 
 ### (1) ‘AR 모드’ 클릭 시 카메라가 안 뜨는 문제
   * iPad의 우측 상단부에서, 위에서 아래 방향으로 드래그하여 탭을 열어 밝기를 조절한다.
