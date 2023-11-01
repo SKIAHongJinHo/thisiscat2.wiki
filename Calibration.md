@@ -1,10 +1,15 @@
-[(1) calibration 시 상하 방향이 크게 맞지 않는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#1-calibration-%EC%8B%9C-%EC%83%81%ED%95%98-%EB%B0%A9%ED%96%A5%EC%9D%B4-%ED%81%AC%EA%B2%8C-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+<details>
+<summary>calibration</summary>
+<div markdown="1">
 
-[(2) "Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#2-scene-quality-%EA%B0%80-%EB%82%AE%EC%95%84-advice-try-to-find-a-more-messy-or-complex-looking-area)
+- [(1) calibration 시 상하 방향이 크게 맞지 않는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#1-calibration-%EC%8B%9C-%EC%83%81%ED%95%98-%EB%B0%A9%ED%96%A5%EC%9D%B4-%ED%81%AC%EA%B2%8C-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+- [(2) "Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#2-scene-quality-%EA%B0%80-%EB%82%AE%EC%95%84-advice-try-to-find-a-more-messy-or-complex-looking-area)
+- [(3) scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#3-scan-%EC%9D%B4-%EC%83%81%ED%95%98%EC%A2%8C%EC%9A%B0%EA%B0%80-%EC%95%84%EB%8B%8C-%EB%8B%A4%EB%A5%B8-%EB%B6%80%EB%B6%84%EC%9D%B4-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0-or-place-the-target-in-the-center-of-the-screen-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%9C%A8%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+- [(4) "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#4-scanner-%EC%95%B1-%EC%8B%A4%ED%96%89-%ED%9B%84--please-connect-structure-sensor--%EB%9D%BC%EB%8A%94-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
-[(3) scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#3-scan-%EC%9D%B4-%EC%83%81%ED%95%98%EC%A2%8C%EC%9A%B0%EA%B0%80-%EC%95%84%EB%8B%8C-%EB%8B%A4%EB%A5%B8-%EB%B6%80%EB%B6%84%EC%9D%B4-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0-or-place-the-target-in-the-center-of-the-screen-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%9C%A8%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
-[(4) "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#4-scanner-%EC%95%B1-%EC%8B%A4%ED%96%89-%ED%9B%84--please-connect-structure-sensor--%EB%9D%BC%EB%8A%94-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+</div>
+</details>
 
 ---
 ---
