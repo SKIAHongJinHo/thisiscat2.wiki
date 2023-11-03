@@ -1,4 +1,4 @@
-1) Build 할 Mars Project 폴더 열기. ( Fork 이용 )
+1. Build 할 Mars Project 폴더 열기. ( Fork 이용 )
 <img width="1280" alt="Screenshot 2023-10-30 at 11 49 14 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/463425bc-fd6b-4d5d-9844-1f4bff424d13">
 
 ---
