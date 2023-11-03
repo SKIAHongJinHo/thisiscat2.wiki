@@ -1,7 +1,7 @@
 
 # Server Upload
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|<div style="width:2090px">적용 일자<div>|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
 |2023.10.13|Server Upload 실패시 사용자에게 정보를 알려줄 알림 추가|Upload 중에 서버 연결을 끊으면 경고 알림<br><br> before : <br>없음<br><br>after : <br>발생|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |2023.10.13|Bone Segmentation 후 Server로 Upload 가 안됨|모든 Skin을 Eraser로 지우고 Bone Auto Segmentation 기능 사용 후 Server Upload 시<br><br> before : <br> 실패 <br><br>after : <br>성공 및 dev 페이지에서 데이터 확인 가능|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
