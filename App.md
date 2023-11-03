@@ -1,6 +1,6 @@
 <details>
 <summary> 
-<a href = "https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#ar">AR</a>
+ <a href = "https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#ar">AR</a>
 </summary>
 <div markdown="1">
 
@@ -14,7 +14,7 @@
 </details>
 
 <details>
-<summary>Etc</summary>
+ <summary><a href = "https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#ETC">ETC</a></summary>
 <div markdown="1">
 
 - [(5) SKIA App 업데이트 이후 성능저하 등 정상 작동이 안 되는 경우 ](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#5-skia-app-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%9D%B4%ED%9B%84-%EC%84%B1%EB%8A%A5%EC%A0%80%ED%95%98-%EB%93%B1-%EC%A0%95%EC%83%81-%EC%9E%91%EB%8F%99%EC%9D%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
