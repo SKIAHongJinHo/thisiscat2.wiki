@@ -11,7 +11,7 @@
 # Volume 및 Nrrd
 
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
-|---|---|--------------------------------------|---|
+|---|---|---|---|
 |2023.10.03| Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제 | before : <br>Eraser로 Skin 일부분 삭제 후 Show AR 사용 시 AR Mesh가 변경 사항을 반영하지 못함 <br><br> after : <br>Eraser로 Skin 일부분 삭제 후 Show AR 사용 시 AR Mesh가 최신 변경 사항을 반영함 (download (캐시 폴더)로 가서 SKIN.obj 에 정상적으로 반영됐는지 확인) |[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |2023.09.28| nrrd 파일에 확장을 위해 Color 값을 포함하기 위해 리팩토링 | before : <br>Dicom File을 신규로 올린 다음 lesion , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일을 열면 lesion(2 ~ 6) , Skin(1) , Bone(7) 이  `lesion1:= 3` 형식으로 저장되고 Color값 및 Nrrd Version 정보가 없다 <br><br>after : <br>Dicom File 을 신규로 올린 다음 Label , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일을 열어 Label(3 ~ 7) ,Skin(1) , Bone(2) 의 segValue 및 Color 값이 저장하는지 확인한 다음 Processor에서 Server Upload, Show AR , Segmentation을 사용해 본다 |[#122](https://github.com/dev-skia/mars-processor/issues/122)|
 |2023.09.25|상단 메뉴바의 logout을 이용하는 경우 Slice View와 3D View에 남아있던 데이터들을 Clear 해주는 기능 구현| before : <br>Dicom 파일을 연 상태에서 상단 메뉴바의 logout을 이용하는 경우 Slice View 및 3D View에 데이터가 그대로 남아있음 <br><br> after : <br>Dicom 파일을 Patient List에서 연 다음 Segmentation Tool로 Label 생성 후 상단 메뉴의 Logout을 이용하여 데이터 Clear 되는지 확인 -> 다시 로그인 후 Patient List로 아무 Dicom을 연 다음 정상적으로 Load 하는지 확인|[#3](https://github.com/dev-skia/mars-processor/issues/3)|
