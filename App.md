@@ -1,5 +1,5 @@
 <details>
-<summary>AR</summary>
+<summary>[AR](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#ar)</summary>
 <div markdown="1">
 
   - [(1) "AR 모드" 클릭 시 카메라가 안 뜨는 문제](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#1-ar-%EB%AA%A8%EB%93%9C-%ED%81%B4%EB%A6%AD-%EC%8B%9C-%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%80-%EC%95%88-%EB%9C%A8%EB%8A%94-%EB%AC%B8%EC%A0%9C)
