@@ -1,7 +1,7 @@
 
 # Server Upload
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자|Bug-문제 상황/추가 기능-배경 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|테스트 절차 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|관련 이슈|
 |---|:---|:---|---|
 |2023.10.13|Server Upload 실패시 사용자에게 정보를 알려줄 알림 추가|Upload 중에 서버 연결을 끊으면 경고 알림<br><br> before : <br>없음<br><br>after : <br>발생|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |2023.10.13|Bone Segmentation 후 Server로 Upload 가 안됨|모든 Skin을 Eraser로 지우고 Bone Auto Segmentation 기능 사용 후 Server Upload 시<br><br> before : <br> 실패 <br><br>after : <br>성공 및 dev 페이지에서 데이터 확인 가능|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
@@ -10,7 +10,7 @@
 
 # Volume 및 Nrrd
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자|Bug-문제 상황/추가 기능-배경 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|테스트 절차 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|관련 이슈|
 |---|:---|:---|---|
 |2023.10.03| Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제 | before : <br>Eraser로 Skin 일부분 삭제 후 Show AR 사용 시 AR Mesh가 변경 사항을 반영하지 못함 <br><br> after : <br>Eraser로 Skin 일부분 삭제 후 Show AR 사용 시 AR Mesh가 최신 변경 사항을 반영함 (download (캐시 폴더)로 가서 SKIN.obj 에 정상적으로 반영됐는지 확인) |[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |2023.09.28| nrrd 파일에 확장을 위해 Color 값을 포함하기 위해 리팩토링 | before : <br>Dicom File을 신규로 올린 다음 lesion , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일을 열면 lesion(2 ~ 6) , Skin(1) , Bone(7) 이  `lesion1:= 3` 형식으로 저장되고 Color값 및 Nrrd Version 정보가 없다 <br><br>after : <br>Dicom File 을 신규로 올린 다음 Label , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일을 열어 Label(3 ~ 7) ,Skin(1) , Bone(2) 의 segValue 및 Color 값이 저장하는지 확인한 다음 Processor에서 Server Upload, Show AR , Segmentation을 사용해 본다 |[#122](https://github.com/dev-skia/mars-processor/issues/122)|
