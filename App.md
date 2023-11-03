@@ -50,7 +50,7 @@ Scene : AR 스캔 성공 시 생성되는 영역
 
 <details>
 <summary>ETC</summary>
-<div markdown="1">
+<div markdown="2">
 
 ### (5) SKIA App 업데이트 이후 성능저하 등 정상 작동이 안 되는 경우 
   * Calibration 폴더 내의 "Structure App" 을 실행한다.
