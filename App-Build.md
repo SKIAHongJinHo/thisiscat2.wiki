@@ -3,8 +3,7 @@
 
 ---
 
-2. Finder에서 Mars Project의 경로를 연다음 MARS.xcworkspace를 실행
-
+2. Finder에서 Mars Project의 경로를 연 다음 MARS.xcworkspace를 실행
 <img width="1280" alt="Screenshot 2023-10-30 at 11 49 40 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/3294faf7-77bf-40bf-bbde-691e10450493">
 
 ---
@@ -14,6 +13,6 @@
 
 ---
 
-4. 상단 메뉴에서 Mars로 설정 후 [ Command + R ]를 눌러 Build
+4. 상단 메뉴에서 Mars로 설정 후 [ Command + R ]를 눌러 Build 실행
 <img width="1280" alt="Screenshot 2023-10-30 at 11 50 09 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/14d94260-e425-44a2-8890-c8268502d57d">
 
