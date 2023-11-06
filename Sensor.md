@@ -4,7 +4,7 @@
 
 - [Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 표시될 때 (Laser 에러)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#status-led-----%EB%B9%A8%EA%B0%84%EC%83%89%EC%9C%BC%EB%A1%9C-%ED%91%9C%EC%8B%9C%EB%90%A0-%EB%95%8C-laser-%EC%97%90%EB%9F%AC)
 - [Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 천천히 깜빡일 때 (전원 에러)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#status-led-----%EB%B9%A8%EA%B0%84%EC%83%89%EC%9C%BC%EB%A1%9C-%EC%B2%9C%EC%B2%9C%ED%9E%88-%EA%B9%9C%EB%B9%A1%EC%9D%BC-%EB%95%8C-%EC%A0%84%EC%9B%90-%EC%97%90%EB%9F%AC)
-- [Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 빠르게 깜빡일 때 (CPU 에러)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#3-status-led-----%EB%B9%A8%EA%B0%84%EC%83%89%EC%9C%BC%EB%A1%9C-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EA%B9%9C%EB%B9%A1%EC%9D%BC-%EB%95%8C-cpu-%EC%97%90%EB%9F%AC)
+- [Status LED <img src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2f30b5e4-c5eb-41aa-9511-4c8d22f4b0b4"  width=10/>  - 빨간색으로 빠르게 깜빡일 때 (CPU 에러)](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#status-led-----%EB%B9%A8%EA%B0%84%EC%83%89%EC%9C%BC%EB%A1%9C-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EA%B9%9C%EB%B9%A1%EC%9D%BC-%EB%95%8C-cpu-%EC%97%90%EB%9F%AC)
 
 </div>
 </details>
