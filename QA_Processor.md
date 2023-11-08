@@ -22,7 +22,7 @@
 
 # UI
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자 <img width="100" height="1">|Bug-문제 상황/추가 기능-배경 <img width="400" height="1">|테스트 절차 <img width="600" height="1">|관련 이슈 <img width="70" height="1">|
 |---|:---|:---|---|
 |2023.10.16|추가 기능 : <br>Breast 버전으로 설정된 아이콘,<br> 로고 이미지 변경 | 상단 메뉴 및 설정창의 로고 아이콘 변경<br><br> before : <br>![legacy](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2b03e13a-eb6a-4d0c-a501-74ecb9e75c34)<br>![legaycsetting](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a6cf362a-dafd-4393-b31e-948048a23e7a)<br><br>after : <br>![new](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/696a4664-397d-45f5-b0d7-e575349db21a)<br>![newsetting](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/39783c6f-5b10-4d07-b2a3-e8a6e9779397)<br> &nbsp;|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
 |2023.10.16|추가 기능 : <br>확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI & UX 변경| Label List 창의 Clear, Visible(눈모양) 아이콘 변경<br>Auto Segmentation 아이콘 위치 및 이미지 변경<br><br> before : <br>![legacy](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/f5f8bc49-e5e8-42be-b297-d52dcf8c2aa1)<br><br> after : <br>![new](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/350f7e8a-c397-4f20-b091-171aea9d1ce0)<br> &nbsp; |[#92](https://github.com/dev-skia/mars-processor/issues/92)|
