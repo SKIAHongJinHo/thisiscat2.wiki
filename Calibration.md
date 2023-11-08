@@ -30,13 +30,13 @@
 
 <h1>방향 문제</h1>
 
-### calibration 시 상하 방향이 크게 맞지 않는 경우
+### 상황 : calibration 수행 후 / 증상 : 상하 방향이 크게 맞지 않는 경우
   * 고급 설정의 수동 calibration 을 통해 조정을 한 후, "Structure Sensor Calibration" 을 진행
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a7840aca-ccf4-434e-ae0d-13dcc5c707ab)
 
 
-### scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우
+### 상황 : 3D scan 수행 후 / 증상 : 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구 발생
   * calibration 폴더 안의 "Calibration" App 을 실행한다.
     * 물음표 아이콘을 누른다.
     * "Preform refinement" 를 누른다.
