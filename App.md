@@ -7,7 +7,7 @@
   - [상황 : "AR 모드" 클릭 시 / 증상 : 카메라가 안 뜨는 문제](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%83%81%ED%99%A9--ar-%EB%AA%A8%EB%93%9C-%ED%81%B4%EB%A6%AD-%EC%8B%9C--%EC%A6%9D%EC%83%81--%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%80-%EC%95%88-%EB%9C%A8%EB%8A%94-%EB%AC%B8%EC%A0%9C)
   - [상황 : 3D 스캔 후 / 증상 : 문구 - "AR Tracking lost" 또는 "Keep at least 40cm away from patient. Too close!"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%83%81%ED%99%A9--3d-%EC%8A%A4%EC%BA%94-%ED%9B%84--%EC%A6%9D%EC%83%81--%EB%AC%B8%EA%B5%AC---ar-tracking-lost-%EB%98%90%EB%8A%94-keep-at-least-40cm-away-from-patient-too-close)
   - [상황 : 사용 중 / 증상 : "AR Tracking lost" 이후 정합이 틀어진 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%83%81%ED%99%A9--%EC%82%AC%EC%9A%A9-%EC%A4%91--%EC%A6%9D%EC%83%81--ar-tracking-lost-%EC%9D%B4%ED%9B%84-%EC%A0%95%ED%95%A9%EC%9D%B4-%ED%8B%80%EC%96%B4%EC%A7%84-%EA%B2%BD%EC%9A%B0)
-  - [상황 : AR 스캔 중 / 증상 : 문구 - "STTracker received varying color exposure but the..."](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#ar-%EC%8A%A4%EC%BA%94-%EC%A4%91-sttracker-received-varying-color-exposure-but-the-%EB%9D%BC%EB%8A%94-%EB%A9%94%EC%8B%9C%EC%A7%80%EA%B0%80-%EB%9C%B0-%EB%95%8C)
+  - [상황 : AR 스캔 중 / 증상 : 문구 - "STTracker received varying color exposure but the..."](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%83%81%ED%99%A9--ar-%EC%8A%A4%EC%BA%94-%EC%A4%91--%EC%A6%9D%EC%83%81--%EB%AC%B8%EA%B5%AC---sttracker-received-varying-color-exposure-but-the)
 
 
 </div>
