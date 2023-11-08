@@ -28,25 +28,6 @@
 ---
 ---
 
-<h1>calibration</h1>
-
-
-
-### "Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"
-  * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
-  * 주변 조명을 밝게 하여 "Indoor Calibration Target" 이 보다 잘 인식되도록 한다.
-  * 디바이스를 너무 빠르게 이동하지 않도록 한다.
-
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
-
-
-
-### "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우
-  *  디바이스 뒤편의 케이블을 연결한다.
-
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ee7ab6e8-d180-4033-9e39-84cbc6b3d183)
-
-
 <h1>방향 문제</h1>
 
 ### calibration 시 상하 방향이 크게 맞지 않는 경우
@@ -68,3 +49,22 @@
   * 해당 사진과 같이 평평한 벽에서 1.2m (4ft) 거리를 두고 진행한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/62aa5fb9-4ecc-4938-958b-39c8ea487b6e)
+
+
+<h1>Etc</h1>
+
+
+
+### "Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"
+  * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
+  * 주변 조명을 밝게 하여 "Indoor Calibration Target" 이 보다 잘 인식되도록 한다.
+  * 디바이스를 너무 빠르게 이동하지 않도록 한다.
+
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
+
+
+
+### "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우
+  *  디바이스 뒤편의 케이블을 연결한다.
+
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ee7ab6e8-d180-4033-9e39-84cbc6b3d183)
