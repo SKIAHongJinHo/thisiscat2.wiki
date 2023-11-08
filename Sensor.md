@@ -14,7 +14,7 @@
 <summary><a href="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#%EC%95%B1-%EB%A9%88%EC%B6%A4">앱 멈춤</a></summary>
 <div markdown="2">
 
-- [상황 : 사용 중 / 증상 : 앱이 갑자기 멈추거나 꺼지는 경우 or 매칭 완료 시 앱이 멈춤](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#%EC%95%B1%EC%9D%B4-%EA%B0%91%EC%9E%90%EA%B8%B0-%EB%A9%88%EC%B6%94%EA%B1%B0%EB%82%98-%EA%BA%BC%EC%A7%80%EB%8A%94-%EA%B2%BD%EC%9A%B0-or-%EB%A7%A4%EC%B9%AD-%EC%99%84%EB%A3%8C-%EC%8B%9C-%EC%95%B1%EC%9D%B4-%EB%A9%88%EC%B6%94%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+- [상황 : 사용 중 / 증상 : 앱이 갑자기 멈추거나 꺼지는 경우 or 매칭 완료 시 앱이 멈춤](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Sensor#%EC%83%81%ED%99%A9--%EC%82%AC%EC%9A%A9-%EC%A4%91--%EC%A6%9D%EC%83%81--%EC%95%B1%EC%9D%B4-%EA%B0%91%EC%9E%90%EA%B8%B0-%EB%A9%88%EC%B6%94%EA%B1%B0%EB%82%98-%EA%BA%BC%EC%A7%80%EB%8A%94-%EA%B2%BD%EC%9A%B0-or-%EB%A7%A4%EC%B9%AD-%EC%99%84%EB%A3%8C-%EC%8B%9C-%EC%95%B1%EC%9D%B4-%EB%A9%88%EC%B6%A4)
 
 </div>
 </details>
