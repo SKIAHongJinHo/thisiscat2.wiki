@@ -1,10 +1,24 @@
+
+
 <details>
-<summary> <a href ="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#calibration">calibration</a> </summary>
+<summary> <a href ="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#calibration">방향 문제</a> </summary>
 <div markdown="1">
 
 - [calibration 시 상하 방향이 크게 맞지 않는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#calibration-%EC%8B%9C-%EC%83%81%ED%95%98-%EB%B0%A9%ED%96%A5%EC%9D%B4-%ED%81%AC%EA%B2%8C-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0)
-- ["Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#scene-quality-%EA%B0%80-%EB%82%AE%EC%95%84-advice-try-to-find-a-more-messy-or-complex-looking-area)
+
 - [scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#scan-%EC%9D%B4-%EC%83%81%ED%95%98%EC%A2%8C%EC%9A%B0%EA%B0%80-%EC%95%84%EB%8B%8C-%EB%8B%A4%EB%A5%B8-%EB%B6%80%EB%B6%84%EC%9D%B4-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0-or-place-the-target-in-the-center-of-the-screen-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%9C%A8%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+
+</div>
+</details>
+
+
+<details>
+<summary> <a href ="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#calibration">Etc</a> </summary>
+<div markdown="1">
+
+
+- ["Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#scene-quality-%EA%B0%80-%EB%82%AE%EC%95%84-advice-try-to-find-a-more-messy-or-complex-looking-area)
+
 - ["Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#scanner-%EC%95%B1-%EC%8B%A4%ED%96%89-%ED%9B%84--please-connect-structure-sensor--%EB%9D%BC%EB%8A%94-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
 
@@ -16,10 +30,7 @@
 
 <h1>calibration</h1>
 
-### calibration 시 상하 방향이 크게 맞지 않는 경우
-  * 고급 설정의 수동 calibration 을 통해 조정을 한 후, "Structure Sensor Calibration" 을 진행
 
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a7840aca-ccf4-434e-ae0d-13dcc5c707ab)
 
 ### "Scene Quality" 가 낮아 "Advice: Try to find a more messy, or complex-looking area"
   * 센서, 연결 케이블, 디바이스들 간의 연결부를 확인한다.
@@ -27,6 +38,22 @@
   * 디바이스를 너무 빠르게 이동하지 않도록 한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b16980a6-01e5-4391-9a3e-feb3078d31c2)
+
+
+
+### "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우
+  *  디바이스 뒤편의 케이블을 연결한다.
+
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ee7ab6e8-d180-4033-9e39-84cbc6b3d183)
+
+
+<h1>방향 문제</h1>
+
+### calibration 시 상하 방향이 크게 맞지 않는 경우
+  * 고급 설정의 수동 calibration 을 통해 조정을 한 후, "Structure Sensor Calibration" 을 진행
+
+![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a7840aca-ccf4-434e-ae0d-13dcc5c707ab)
+
 
 ### scan 이 상하좌우가 아닌 다른 부분이 맞지 않는 경우 or "Place the target in the center of the screen." 문구가 뜨는 경우
   * calibration 폴더 안의 "Calibration" App 을 실행한다.
@@ -41,8 +68,3 @@
   * 해당 사진과 같이 평평한 벽에서 1.2m (4ft) 거리를 두고 진행한다.
 
 ![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/62aa5fb9-4ecc-4938-958b-39c8ea487b6e)
-
-### "Scanner" 앱 실행 후  "Please connect Structure Sensor."  라는 문구가 나타나는 경우
-  *  디바이스 뒤편의 케이블을 연결한다.
-
-![image](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/ee7ab6e8-d180-4033-9e39-84cbc6b3d183)
