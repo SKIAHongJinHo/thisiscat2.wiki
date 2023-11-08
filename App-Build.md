@@ -8,7 +8,7 @@
 
 ---
 
-- Xcode 실행 후 상단 메뉴에서 올바른 IPad와 연결
+- Xcode 실행 후 상단 메뉴에서 올바른 iPad와 연결
 <img width="1280" alt="Screenshot 2023-10-30 at 11 50 04 AM" src="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/b09adf74-70f0-4bf8-8522-0cae7a3360a6">
 
 ---
