@@ -46,8 +46,8 @@
 
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
-|2023.10.16|packages.config 에 필요한 DLL이 누락되어 있어 file not found 문제 발생 | before : <br>Commit ( 72763df ) 에서 실행한 후 file not found 문제가 발생 <br><br> after : <br> 유니티를 열었을 때 모든 Package 들을 다운로드 및 사용 가능 <br> &nbsp; |[#140](https://github.com/dev-skia/mars-processor/issues/140)|
-|2023.07.18| 환자 데이터 로드 전에 ToolBar, Slice View ,3D View 선택 못 하게 처리가 필요 | before : <br>환자 데이터 로드 전에 ToolBar, Slice View, 3D View의 모든 버튼 클릭 가능 <br><br> after : <br>환자 데이터 로드 전에 ToolBar, Slice View, 3D View의 모든 버튼 클릭 불가능 <br> &nbsp; |[#2](https://github.com/dev-skia/mars-processor/issues/2)|
-|2023.08.03| MarsProcessor.json 파일의 내용이 들여쓰기가 되지 않아 가독성이 안 좋음 | before : <br>MarsProcessor.json 및 DefaultConfig.json에서 들여쓰기 미적용 <br><br> after : <br>MarsProcessor.json 및 DefaultConfig.json에서 들여쓰기 적용 <br> &nbsp;|[#6](https://github.com/dev-skia/mars-processor/issues/6)| 
+|2023.10.16|Bug : <br>packages.config 에 필요한 DLL이 누락되어 있어 file not found error 발생 | before : <br>Commit ( 72763df ) 에서 실행한 후 file not found 문제가 발생 <br><br> after : <br> 유니티를 열었을 때 모든 Package 들을 다운로드 및 사용 가능 <br> &nbsp; |[#140](https://github.com/dev-skia/mars-processor/issues/140)|
+|2023.07.18|추가 기능 : <br>환자 데이터 로드 전에 ToolBar, Slice View ,3D View 조작의 여지가 있어 비활성화 필요 |환자 데이터 로드 전에 ToolBar, Slice View, 3D View의 모든 버튼 클릭<br><br> before : <br>가능 <br><br> after : <br>불가능 <br> &nbsp; |[#2](https://github.com/dev-skia/mars-processor/issues/2)|
+|2023.08.03|추가 기능 : <br>MarsProcessor.json 파일의 내용이 들여쓰기가 되지 않아 가독성이 안 좋아 개선 필요 |MarsProcessor.json 및 DefaultConfig.json에서 들여쓰기<br><br>before : <br>미적용 <br><br> after : <br>적용 <br> &nbsp;|[#6](https://github.com/dev-skia/mars-processor/issues/6)| 
 
 
