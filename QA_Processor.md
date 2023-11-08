@@ -2,7 +2,7 @@
 
 # Server Upload
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="300" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|---|
 |2023.10.13| 추가 기능 : <br>Server Upload 실패 시 더 이상 진행할 수 없기 때문에 사용자에게 정보를 알려줄 알림이 필요|Upload 에 실패 시 경고 알림창<br><br> before : <br>없음<br><br>after : <br>발생 <br> &nbsp;|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |2023.10.13| Bug : <br>Bone Segmentation 후 Server 로 Upload 가 미작동|Bone Segmentation 후 Server 로 Upload 시<br><br> before : <br> 실패 <br><br>after : <br>성공 및 dev 페이지에서 데이터 확인 가능 <br> &nbsp;|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
@@ -12,7 +12,7 @@
 # Volume 및 Nrrd
 
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="300" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|---|
 |2023.10.03| Bug : <br>Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제 | Eraser 로 Skin 삭제 후 Show AR 사용 시 AR Mesh 가 Segmentation 의 <br><br> before : <br>변경 사항을 미반영<br><br> after : <br>최신 변경 사항을 반영<br> &nbsp;|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |2023.09.28| 추가 기능 :<br>App 에서 사용할 Label Color 값을 Processor 에서 Nrrd 파일에 저장할 필요 |Dicom File을 신규로 올린 다음 lesion , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일의 값이 <br><br> before : <br>`lesion1:= 3` 형식으로 저장되고 Color값 및 Nrrd Version 정보가 없다<br><br>after : <br> `segValue`와 Color 가 `{ Key :Value }` 형태로 저장, Nrrd Version 정보 제공 및 App에서 Label Color를 확인 가능<br> &nbsp;|[#122](https://github.com/dev-skia/mars-processor/issues/122)|
@@ -23,7 +23,7 @@
 
 # UI
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="300" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|---|
 |2023.10.16|추가 기능 : <br>Breast 버전으로 설정된 아이콘,<br> 로고 이미지 변경 | 상단 메뉴 및 설정창의 로고 아이콘 변경<br><br> before : <br>![legacy](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2b03e13a-eb6a-4d0c-a501-74ecb9e75c34)<br>![legaycsetting](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a6cf362a-dafd-4393-b31e-948048a23e7a)<br><br>after : <br>![new](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/696a4664-397d-45f5-b0d7-e575349db21a)<br>![newsetting](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/39783c6f-5b10-4d07-b2a3-e8a6e9779397)<br> &nbsp;|[#150](https://github.com/dev-skia/mars-processor/pull/150)|
 |2023.10.16|추가 기능 : <br>확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 Lesion List UI & UX 변경| Label List 창의 Clear, Visible(눈모양) 아이콘 변경<br>Auto Segmentation 아이콘 위치 및 이미지 변경<br><br> before : <br>![legacy](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/f5f8bc49-e5e8-42be-b297-d52dcf8c2aa1)<br><br> after : <br>![new](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/350f7e8a-c397-4f20-b091-171aea9d1ce0)<br> &nbsp; |[#92](https://github.com/dev-skia/mars-processor/issues/92)|
@@ -32,20 +32,20 @@
 
 # Config
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="300" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|---|
 |2023.10.05|추가 기능 :<br>App 에서 병변 모드가 on / off 를 지원할 수 있게<br> Processor에서 `skinProjection` 옵션을 설정할 수 있도록 변경 | before : <br>`skinProjection` 관련된 설정 불가 <br><br> after : <br>Processor에서  Config 파일에서 `LabelMeshDefaultSkinProjection` 을 통해 설정 가능 <br> &nbsp;|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
 |2023.09.08|추가 기능 :<br>배포 시 버전 관리의 필요 |Processor를 빌드한 후 버전관리 기능<br><br> before : <br>미적용 <br><br> after : <br>지원 - DefaultSetting.json 파일을 생성한 후 `RequiredParentProcess` 에 "Update&Run.exe" , `RequiredArgument`에 "skia"를 작성하여 저장한 다음 Update&Run.exe 와 실행 파일을 이용<br> &nbsp; |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
 
 # Network
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="300" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|---|
 |2023.08.11|Bug :<br>서버에서 Jwt authentication header 를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(`SignIn`, `GetVersion`)을 Jwt header 없이 호출하면 인증 오류 ( `status : 401` )가 발생하던 문제 발생 |AllowAnonymous API (`SignIn`, `GetVersion`) 를 호출시<br><br> before : <br>인증 오류( `status : 401` ) 반환 <br><br> after : <br>성공 메시지 ( `status : 200` ) 반환 <br> &nbsp;|[#76](https://github.com/dev-skia/mars-processor/issues/76)|
 
 # Etc
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="300" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|---|
 |2023.10.16|Bug : <br>packages.config 에 필요한 DLL이 누락되어 있어 file not found error 발생 | before : <br>Commit ( 72763df ) 에서 실행한 후 file not found 문제가 발생 <br><br> after : <br> 유니티를 열었을 때 모든 Package 들을 다운로드 및 사용 가능 <br> &nbsp; |[#140](https://github.com/dev-skia/mars-processor/issues/140)|
 |2023.07.18|추가 기능 : <br>환자 데이터 로드 전에 ToolBar, Slice View ,3D View 조작의 여지가 있어 비활성화 필요 |환자 데이터 로드 전에 ToolBar, Slice View, 3D View의 모든 버튼 클릭<br><br> before : <br>가능 <br><br> after : <br>불가능 <br> &nbsp; |[#2](https://github.com/dev-skia/mars-processor/issues/2)|
