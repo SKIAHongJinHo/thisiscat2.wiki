@@ -13,7 +13,7 @@
 
 
 <details>
-<summary> <a href ="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#calibration">Etc</a> </summary>
+<summary> <a href ="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#etc">Etc</a> </summary>
 <div markdown="1">
 
 
