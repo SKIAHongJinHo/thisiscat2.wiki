@@ -40,7 +40,7 @@
 
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|---|--------------------------------------|---|
-|2023.08.11|Bug :<br>서버에서 Jwt authentication header 를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(`SignIn`, `GetVersion`)을 Jwt header 없이 호출하면 401 status message가 발생하던 문제 발생 |AllowAnonymous API (`SignIn`, `GetVersion`) 를 호출시<br><br> before : <br>401 status message를 반환 <br><br> after : <br>status message ( 200 ) 성공 반환 <br> &nbsp;|[#76](https://github.com/dev-skia/mars-processor/issues/76)|
+|2023.08.11|Bug :<br>서버에서 Jwt authentication header 를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(`SignIn`, `GetVersion`)을 Jwt header 없이 호출하면 인증 오류 ( `status : 401` )가 발생하던 문제 발생 |AllowAnonymous API (`SignIn`, `GetVersion`) 를 호출시<br><br> before : <br>인증 오류( `status : 401` ) 반환 <br><br> after : <br>성공 메시지 ( `status : 200` ) 반환 <br> &nbsp;|[#76](https://github.com/dev-skia/mars-processor/issues/76)|
 
 # Etc
 
