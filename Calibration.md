@@ -17,7 +17,7 @@
 <div markdown="1">
 
 
-- [상황 : "Scene Quality" 가 낮음 / 증상 : 문구 - "Advice: Try to find a more messy, or complex-looking area"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#scene-quality-%EA%B0%80-%EB%82%AE%EC%95%84-advice-try-to-find-a-more-messy-or-complex-looking-area)
+- [상황 : "Scene Quality" 가 낮음 / 증상 : 문구 - "Advice: Try to find a more messy, or complex-looking area"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#%EC%83%81%ED%99%A9--scene-quality-%EA%B0%80-%EB%82%AE%EC%9D%8C--%EC%A6%9D%EC%83%81--%EB%AC%B8%EA%B5%AC---advice-try-to-find-a-more-messy-or-complex-looking-area)
 
 - [상황 : "Scanner" 앱 실행 / 증상 : 문구 -  "Please connect Structure Sensor."](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#scanner-%EC%95%B1-%EC%8B%A4%ED%96%89-%ED%9B%84--please-connect-structure-sensor--%EB%9D%BC%EB%8A%94-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
