@@ -2,7 +2,7 @@
 
 # Server Upload
 
-|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="500" height="0">|테스트 절차<img src="" width="500" height="0">|관련 이슈<img src="" width="70" height="0">|
+|적용 일자<img src="" width="70" height="0">|Bug-문제 상황/추가 기능-배경<img src="" width="300" height="0">|테스트 절차<img src="" width="500" height="0">|관련 이슈<img src="" width="70" height="0">|
 |---|:---|:---|---|
 |2023.10.13| 추가 기능 : <br>Server Upload 실패 시 더 이상 진행할 수 없기 때문에 사용자에게 정보를 알려줄 알림이 필요|Upload 에 실패 시 경고 알림창<br><br> before : <br>없음<br><br>after : <br>발생 <br> &nbsp;|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |2023.10.13| Bug : <br>Bone Segmentation 후 Server 로 Upload 가 미작동|Bone Segmentation 후 Server 로 Upload 시<br><br> before : <br> 실패 <br><br>after : <br>성공 및 dev 페이지에서 데이터 확인 가능 <br> &nbsp;|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
