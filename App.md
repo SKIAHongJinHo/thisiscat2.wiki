@@ -18,7 +18,7 @@
 <div markdown="1">
 
 - [상황 : SKIA App 업데이트 이후 / 증상 : 성능저하 등 정상 작동이 안 됨](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%83%81%ED%99%A9--skia-app-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%9D%B4%ED%9B%84--%EC%A6%9D%EC%83%81--%EC%84%B1%EB%8A%A5%EC%A0%80%ED%95%98-%EB%93%B1-%EC%A0%95%EC%83%81-%EC%9E%91%EB%8F%99%EC%9D%B4-%EC%95%88-%EB%90%A8)
-- [상황 : 앱 실행 시 / 증상 : 문구 - "Developer Mode Required"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%95%B1-%EC%8B%A4%ED%96%89-%EC%8B%9C-developer-mode-required-%EB%9D%BC%EB%8A%94-%EA%B2%BD%EA%B3%A0-%EB%AC%B8%EA%B5%AC%EA%B0%80-%EB%82%98%EC%98%A4%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+- [상황 : 앱 실행 시 / 증상 : 문구 - "Developer Mode Required"](https://github.com/SKIAHongJinHo/thisiscat2/wiki/App#%EC%83%81%ED%99%A9--%EC%95%B1-%EC%8B%A4%ED%96%89-%EC%8B%9C--%EC%A6%9D%EC%83%81--%EB%AC%B8%EA%B5%AC---developer-mode-required)
 
 </div>
 </details>
