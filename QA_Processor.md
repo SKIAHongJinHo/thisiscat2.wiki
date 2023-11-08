@@ -31,20 +31,20 @@
 
 # Config
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자 <img width="100" height="1">|Bug-문제 상황/추가 기능-배경 <img width="400" height="1">|테스트 절차 <img width="600" height="1">|관련 이슈 <img width="70" height="1">|
 |---|:---|:---|---|
 |2023.10.05|추가 기능 :<br>App 에서 병변 모드가 on / off 를 지원할 수 있게<br> Processor에서 `skinProjection` 옵션을 설정할 수 있도록 변경 | before : <br>`skinProjection` 관련된 설정 불가 <br><br> after : <br>Processor에서  Config 파일에서 `LabelMeshDefaultSkinProjection` 을 통해 설정 가능 <br> &nbsp;|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
 |2023.09.08|추가 기능 :<br>배포 시 버전 관리의 필요 |Processor를 빌드한 후 버전관리 기능<br><br> before : <br>미적용 <br><br> after : <br>지원 - DefaultSetting.json 파일을 생성한 후 `RequiredParentProcess` 에 "Update&Run.exe" , `RequiredArgument`에 "skia"를 작성하여 저장한 다음 Update&Run.exe 와 실행 파일을 이용<br> &nbsp; |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
 
 # Network
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자 <img width="100" height="1">|Bug-문제 상황/추가 기능-배경 <img width="400" height="1">|테스트 절차 <img width="600" height="1">|관련 이슈 <img width="70" height="1">|
 |---|:---|:---|---|
 |2023.08.11|Bug :<br>서버에서 Jwt authentication header 를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(`SignIn`, `GetVersion`)을 Jwt header 없이 호출하면 인증 오류 ( `status : 401` )가 발생하던 문제 발생 |AllowAnonymous API (`SignIn`, `GetVersion`) 를 호출시<br><br> before : <br>인증 오류( `status : 401` ) 반환 <br><br> after : <br>성공 메시지 ( `status : 200` ) 반환 <br> &nbsp;|[#76](https://github.com/dev-skia/mars-processor/issues/76)|
 
 # Etc
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자 <img width="100" height="1">|Bug-문제 상황/추가 기능-배경 <img width="400" height="1">|테스트 절차 <img width="600" height="1">|관련 이슈 <img width="70" height="1">|
 |---|:---|:---|---|
 |2023.10.16|Bug : <br>packages.config 에 필요한 DLL이 누락되어 있어 file not found error 발생 | before : <br>Commit ( 72763df ) 에서 실행한 후 file not found 문제가 발생 <br><br> after : <br> 유니티를 열었을 때 모든 Package 들을 다운로드 및 사용 가능 <br> &nbsp; |[#140](https://github.com/dev-skia/mars-processor/issues/140)|
 |2023.07.18|추가 기능 : <br>환자 데이터 로드 전에 ToolBar, Slice View ,3D View 조작의 여지가 있어 비활성화 필요 |환자 데이터 로드 전에 ToolBar, Slice View, 3D View의 모든 버튼 클릭<br><br> before : <br>가능 <br><br> after : <br>불가능 <br> &nbsp; |[#2](https://github.com/dev-skia/mars-processor/issues/2)|
