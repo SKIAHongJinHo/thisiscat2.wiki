@@ -1,4 +1,6 @@
-
+table colgroup col {
+    width: auto !important;
+}
 
 # Server Upload
 
