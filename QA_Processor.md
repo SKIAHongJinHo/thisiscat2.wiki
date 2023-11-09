@@ -104,7 +104,7 @@
 <tr>
  <td width=100>2023.10.16</td>
  <td width=400> 추가 기능 : <br>Breast 버전으로 설정된 아이콘, 로고 이미지 변경</td>
- <td width=400>상단 메뉴 및 설정창의 로고 아이콘 변경<br><br> before : <br>![legacy](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2b03e13a-eb6a-4d0c-a501-74ecb9e75c34)<br>![legaycsetting](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a6cf362a-dafd-4393-b31e-948048a23e7a)<br><br>after : <br>![new](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/696a4664-397d-45f5-b0d7-e575349db21a)<br>![newsetting](https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/39783c6f-5b10-4d07-b2a3-e8a6e9779397)<br> &nbsp;</td>
+ <td width=400>상단 메뉴 및 설정창의 로고 아이콘 변경<br><br> before : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2b03e13a-eb6a-4d0c-a501-74ecb9e75c34)"/><br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a6cf362a-dafd-4393-b31e-948048a23e7a)"/><br><br>after : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/696a4664-397d-45f5-b0d7-e575349db21a)"/><br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/39783c6f-5b10-4d07-b2a3-e8a6e9779397)"/><br> &nbsp;</td>
  <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/150">#150</a> </td>
 </tr>
 
@@ -129,4 +129,5 @@
  <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/34">#34</a> </td>
 </tr>
 </table>
+
 
