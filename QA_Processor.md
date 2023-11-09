@@ -23,6 +23,12 @@
  <td width=400>Patient List 에서 UPLOADED 표시 안 돼 있는 데이터를 연 다음 segmentation 후 server upload 버튼 클릭 시 <br><br> before : <br>"AR data is already uploaded" 알림 발생 <br><br>after : <br>알림 없이 업로드 성공 <br> &nbsp;</td>
  <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/141">#141</a> </td>
 </tr>
+<tr>
+ <td width=100>2023.08.31</td>
+ <td width=400>추가 기능 : <br>Processor 실행 중에 발생한 Crash Log 를 서버에서 수집하여<br> 개발자가 디버깅에 이용할 필요</td>
+ <td width=400>Processor 실행 중 Crash를 발생하면 해당 Log 서버 업로드 <br><br> before : <br> 미적용 <br><br> after : <br> 지원 및 dev page에서 확인 가능 <br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/34">#34</a> </td>
+</tr>
 </table>
 
 # Server Upload
@@ -32,7 +38,7 @@
 |:---|:---|:---|:---|
 
 
-|2023.08.31| 추가 기능 : <br>Processor 실행 중에 발생한 Crash Log 를 서버에서 수집하여<br> 개발자가 디버깅에 이용할 필요 | Processor 실행 중 Crash를 발생하면 해당 Log 서버 업로드 <br><br> before : <br> 미적용 <br><br> after : <br> 지원 및 dev page에서 확인 가능 <br> &nbsp;|[#34](https://github.com/dev-skia/mars-processor/issues/34)|
+||  | |[#34](https://github.com/dev-skia/mars-processor/issues/34)|
 
 # Volume 및 Nrrd
 
