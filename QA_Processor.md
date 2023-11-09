@@ -34,7 +34,7 @@
 |적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
 |---|:---|:---|:---|
 |2023.10.05|추가 기능 :<br>App 에서 병변 모드가 on / off 를 지원할 수 있게<br> Processor에서 `skinProjection` 옵션을 설정할 수 있도록 변경 | before : <br>`skinProjection` 관련된 설정 불가 <br><br> after : <br>Processor에서  Config 파일에서 `LabelMeshDefaultSkinProjection` 을 통해 설정 가능 <br> &nbsp;|[#135](https://github.com/dev-skia/mars-processor/issues/135)|
-|2023.09.08|추가 기능 :<br>배포 시 버전 관리의 필요 |Processor를 빌드한 후 버전관리 기능<br><br> before : <br>미적용 <br><br> after : <br>지원 - DefaultSetting.json 파일을 생성한 후 `RequiredParentProcess` 에 "Update&Run.exe" , `RequiredArgument`에 "skia"를 작성하여 저장한 다음 Update&Run.exe 와 실행 파일을 이용<br> &nbsp; |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
+|2023.09.08|추가 기능 :<br>배포 시 버전 관리의 필요 |Processor를 빌드한 후 버전관리 기능<br><br> before : <br>미지원 <br><br> after : <br>지원 - DefaultSetting.json 파일을 생성한 후 `RequiredParentProcess` 에 "Update&Run.exe" , `RequiredArgument`에 "skia"를 작성하여 저장한 다음 Update&Run.exe 와 실행 파일을 이용<br> &nbsp; |[#100](https://github.com/dev-skia/mars-processor/issues/100)|
 
 # Network
 
