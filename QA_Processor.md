@@ -1,8 +1,4 @@
-<style>
-mark{
-    color:red;
-}
-</style>
+<span style="color:blue">some *blue* text</span>.
 
 # Server Upload
 
