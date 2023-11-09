@@ -4,7 +4,7 @@
 <summary> <a href ="https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#%EB%B0%A9%ED%96%A5-%EB%AC%B8%EC%A0%9C">방향 문제</a> </summary>
 <div markdown="1">
 
-- [상황 : calibration 수행 / 증상 : 상하 방향이 크게 맞지 않는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#%EC%83%81%ED%99%A9--calibration-%EC%8B%9C--%EC%A6%9D%EC%83%81--%EC%83%81%ED%95%98-%EB%B0%A9%ED%96%A5%EC%9D%B4-%ED%81%AC%EA%B2%8C-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0)
+- [상황 : calibration 수행 / 증상 : 상하 방향이 크게 맞지 않는 경우](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#%EC%83%81%ED%99%A9--calibration-%EC%88%98%ED%96%89--%EC%A6%9D%EC%83%81--%EC%83%81%ED%95%98-%EB%B0%A9%ED%96%A5%EC%9D%B4-%ED%81%AC%EA%B2%8C-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
 - [상황 : 3D scan 수행 후 상하좌우가 아닌 다른 부분이 맞지 않는 경우 / 증상 : 문구 - "Place the target in the center of the screen."](https://github.com/SKIAHongJinHo/thisiscat2/wiki/Calibration#%EC%83%81%ED%99%A9--3d-scan-%EC%88%98%ED%96%89-%ED%9B%84-%EC%83%81%ED%95%98%EC%A2%8C%EC%9A%B0%EA%B0%80-%EC%95%84%EB%8B%8C-%EB%8B%A4%EB%A5%B8-%EB%B6%80%EB%B6%84%EC%9D%B4-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0--%EC%A6%9D%EC%83%81--%EB%AC%B8%EA%B5%AC---place-the-target-in-the-center-of-the-screen)
 
