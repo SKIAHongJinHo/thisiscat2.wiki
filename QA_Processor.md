@@ -1,9 +1,9 @@
 <table>
 <tr>
- <td width=70>dd</td>
-<td width=200>dd</td>
-<td width=200>dd</td>
-<td width=70>dd</td>
+ <td width=100>dd</td>
+<td width=400>dd</td>
+<td width=400>dd</td>
+<td width=100>dd</td>
 </tr>
 </table>
 
