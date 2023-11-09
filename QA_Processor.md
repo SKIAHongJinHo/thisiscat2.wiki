@@ -16,7 +16,7 @@
 
 |적용 일자|Bug-문제 상황/추가 기능-배경 <img width=300/>|테스트 절차|관련 이슈|
 |:---|:---|:---|:---|
-| | <img width=300/>|||
+| | <img width=450/>|||
 |2023.10.03| Bug : <br>Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제 | Eraser 로 Skin 삭제 후 Show AR 사용 시 AR Mesh 가 Segmentation 의 <br><br> before : <br>변경 사항을 미반영<br><br> after : <br>최신 변경 사항을 반영<br> &nbsp;|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |2023.09.28| 추가 기능 :<br>App 에서 사용할 Label Color 값을 Processor 에서<br> Nrrd 파일에 저장할 필요 |Dicom File을 신규로 올린 다음 lesion , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일의 값이 <br><br> before : <br>`lesion1:= 3` 형식으로 저장되고 Color값 및 Nrrd Version 정보가 없다<br><br>after : <br> `segValue`와 Color 가 `{ Key :Value }` 형태로 저장, Nrrd Version 정보 제공 및 App에서 Label Color를 확인 가능<br> &nbsp;|[#122](https://github.com/dev-skia/mars-processor/issues/122)|
 |2023.09.25| 추가 기능 : <br>상단 메뉴바의 logout을 이용하는 경우 <br>Slice View와3D View에 데이터가 남아 있어 조작이 가능하여<br> View Clear 기능 필요|Dicom 파일을 Patient List에서 연 다음 상단 메뉴의 Logout을 이용하여 View의 데이터가<br><br>before : <br>남아있음<br><br> after : <br> 없어짐<br> &nbsp;|[#3](https://github.com/dev-skia/mars-processor/issues/3)|
