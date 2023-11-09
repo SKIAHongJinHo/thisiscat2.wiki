@@ -130,3 +130,46 @@
 </tr>
 </table>
 
+# Config
+
+<table>
+<tr>
+ <td width=100>적용 일자</td>
+ <td width=400>Bug-문제 상황/추가 기능-배경</td>
+ <td width=400>테스트 절차</td>
+ <td width=100>관련 이슈</td>
+</tr>
+
+<tr>
+ <td width=100>2023.10.05</td>
+ <td width=400>추가 기능 :<br>App 에서 병변 모드가 on / off 를 지원할 수 있게 Processor에서 <br> `skinProjection` 옵션을 설정할 수 있도록 변경</td>
+ <td width=400>before : <br>`skinProjection` 관련된 설정 불가 <br><br> after : <br>Processor에서  Config 파일에서 `LabelMeshDefaultSkinProjection` 을 통해 설정 가능 <br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/135">#135</a> </td>
+</tr>
+
+<tr>
+ <td width=100>2023.09.08</td>
+ <td width=400>추가 기능 :<br>배포 시 버전 관리의 필요</td>
+ <td width=400>Processor를 빌드한 후 버전관리 기능<br><br> before : <br>미지원 <br><br> after : <br>지원 - DefaultSetting.json 파일을 생성한 후 `RequiredParentProcess` 에 "Update&Run.exe" , `RequiredArgument`에 "skia"를 작성하여 저장한 다음 Update&Run.exe 와 실행 파일을 이용<br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/100">#100</a> </td>
+</tr>
+
+
+</table>
+
+# Network
+
+<table>
+<tr>
+ <td width=100>적용 일자</td>
+ <td width=400>Bug-문제 상황/추가 기능-배경</td>
+ <td width=400>테스트 절차</td>
+ <td width=100>관련 이슈</td>
+</tr>
+<tr>
+ <td width=100>2023.08.11</td>
+ <td width=400>Bug :<br>서버에서 Jwt authentication header 를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(`SignIn`, `GetVersion`)을 Jwt header 없이 호출하면 인증 오류 ( `status : 401` )가 발생하던 문제 발생</td>
+ <td width=400>AllowAnonymous API (`SignIn`, `GetVersion`) 를 호출시<br><br> before : <br>인증 오류( `status : 401` ) 반환 <br><br> after : <br>성공 메시지 ( `status : 200` ) 반환 <br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/76">#76</a> </td>
+</tr>
+</table>
