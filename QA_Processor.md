@@ -13,7 +13,7 @@
 # Volume 및 Nrrd
 
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
+|적용 일자|Bug-문제 상황/추가 기능-배경<img src="" width=300 height=0/>|테스트 절차|관련 이슈|
 |:---|:---|:---|:---|
 |2023.10.03| Bug : <br>Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제 | Eraser 로 Skin 삭제 후 Show AR 사용 시 AR Mesh 가 Segmentation 의 <br><br> before : <br>변경 사항을 미반영<br><br> after : <br>최신 변경 사항을 반영<br> &nbsp;|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |2023.09.28| 추가 기능 :<br>App 에서 사용할 Label Color 값을 Processor 에서<br> Nrrd 파일에 저장할 필요 |Dicom File을 신규로 올린 다음 lesion , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일의 값이 <br><br> before : <br>`lesion1:= 3` 형식으로 저장되고 Color값 및 Nrrd Version 정보가 없다<br><br>after : <br> `segValue`와 Color 가 `{ Key :Value }` 형태로 저장, Nrrd Version 정보 제공 및 App에서 Label Color를 확인 가능<br> &nbsp;|[#122](https://github.com/dev-skia/mars-processor/issues/122)|
