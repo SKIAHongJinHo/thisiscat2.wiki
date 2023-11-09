@@ -10,7 +10,7 @@
  <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
  <th width=400><b>테스트 절차</b></th>
  <th width=100><b>관련<br>이슈</b></th>
-</tr>
+</tr><tr></tr>
 
 <tr>
  <td width=100>2023.10.13</td>
@@ -44,12 +44,13 @@
 # Volume 및 Nrrd
 
 <table>
+
 <tr>
- <td width=100>적용 일자</td>
- <td width=400>Bug-문제 상황/추가 기능-배경</td>
- <td width=400>테스트 절차</td>
- <td width=100>관련 이슈</td>
-</tr>
+ <th width=100><b>적용 일자</b></th>
+ <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
+ <th width=400><b>테스트 절차</b></th>
+ <th width=100><b>관련<br>이슈</b></th>
+</tr><tr></tr>
 
 <tr>
  <td width=100>2023.10.03</td>
@@ -99,11 +100,11 @@
 
 <table>
 <tr>
- <td width=100>적용 일자</td>
- <td width=400>Bug-문제 상황/추가 기능-배경</td>
- <td width=400>테스트 절차</td>
- <td width=100>관련 이슈</td>
-</tr>
+ <th width=100><b>적용 일자</b></th>
+ <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
+ <th width=400><b>테스트 절차</b></th>
+ <th width=100><b>관련<br>이슈</b></th>
+</tr><tr></tr>
 
 <tr>
  <td width=100>2023.10.16</td>
@@ -138,11 +139,11 @@
 
 <table>
 <tr>
- <td width=100>적용 일자</td>
- <td width=400>Bug-문제 상황/추가 기능-배경</td>
- <td width=400>테스트 절차</td>
- <td width=100>관련 이슈</td>
-</tr>
+ <th width=100><b>적용 일자</b></th>
+ <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
+ <th width=400><b>테스트 절차</b></th>
+ <th width=100><b>관련<br>이슈</b></th>
+</tr><tr></tr>
 
 <tr>
  <td width=100>2023.10.05</td>
@@ -165,11 +166,12 @@
 
 <table>
 <tr>
- <td width=100>적용 일자</td>
- <td width=400>Bug-문제 상황/추가 기능-배경</td>
- <td width=400>테스트 절차</td>
- <td width=100>관련 이슈</td>
-</tr>
+ <th width=100><b>적용 일자</b></th>
+ <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
+ <th width=400><b>테스트 절차</b></th>
+ <th width=100><b>관련<br>이슈</b></th>
+</tr><tr></tr>
+
 <tr>
  <td width=100>2023.08.11</td>
  <td width=400>Bug :<br>서버에서 Jwt authentication header 를 사용하지 않는 AllowAnonymous API 들을 호출하는 함수들(`SignIn`, `GetVersion`)을 Jwt header 없이 호출하면 인증 오류 ( `status : 401` )가 발생하던 문제 발생</td>
@@ -181,29 +183,34 @@
 
 # Etc
 <table>
+
 <tr>
- <td width=100>적용 일자</td>
- <td width=400>Bug-문제 상황/추가 기능-배경</td>
- <td width=400>테스트 절차</td>
- <td width=100>관련 이슈</td>
-</tr>
+ <th width=100><b>적용 일자</b></th>
+ <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
+ <th width=400><b>테스트 절차</b></th>
+ <th width=100><b>관련<br>이슈</b></th>
+</tr><tr></tr>
+
 <tr>
  <td width=100>2023.10.16</td>
  <td width=400>Bug : <br>packages.config 에 필요한 DLL이 누락되어 있어 file not found error 발생</td>
  <td width=400>before : <br>Commit ( 72763df ) 에서 실행한 후 file not found 문제가 발생 <br><br> after : <br> 유니티를 열었을 때 모든 Package 들을 다운로드 및 사용 가능 <br> &nbsp; </td>
  <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/140">#140</a> </td>
 </tr>
+
 <tr>
  <td width=100>2023.07.18</td>
  <td width=400>추가 기능 : <br>환자 데이터 로드 전에 ToolBar, Slice View ,3D View 조작의 여지가 있어 비활성화 필요</td>
  <td width=400>환자 데이터 로드 전에 ToolBar, Slice View, 3D View의 모든 버튼 클릭<br><br> before : <br>가능 <br><br> after : <br>불가능 <br> &nbsp;  </td>
  <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/2">#2</a> </td>
 </tr>
+
 <tr>
  <td width=100>2023.08.03</td>
  <td width=400>추가 기능 : <br>MarsProcessor.json 파일의 내용이 들여쓰기가 되지 않아 가독성이 안 좋아 개선 필요</td>
  <td width=400>MarsProcessor.json 및 DefaultConfig.json에서 들여쓰기<br><br>before : <br>미적용 <br><br> after : <br>적용 <br> &nbsp; </td>
  <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/6">#6</a> </td>
 </tr>
+
 </table>
 
