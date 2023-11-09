@@ -9,7 +9,7 @@
  <td width=100>2023.10.13</td>
  <td width=400> 추가 기능 : <br>Server Upload 실패 시 더 이상 진행할 수 없기 때문에 사용자에게 정보를 알려줄 알림이 필요</td>
  <td width=400>Upload 에 실패 시 경고 알림창<br><br> before : <br>없음<br><br>after : <br>발생 <br> &nbsp;</td>
- <td width=100>[#118](https://github.com/dev-skia/mars-processor/issues/118)</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/118">#118</a> </td>
 </tr>
 </table>
 
