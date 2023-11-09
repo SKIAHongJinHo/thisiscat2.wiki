@@ -109,10 +109,10 @@
 </tr>
 
 <tr>
- <td width=100>2023.10.13</td>
- <td width=400>Bug : <br>Bone Segmentation 후 Server 로 Upload 가 미작동</td>
- <td width=400>Bone Segmentation 후 Server 로 Upload 시<br><br> before : <br> 실패 <br><br>after : <br>성공 및 dev 페이지에서 데이터 확인 가능 <br> &nbsp;</td>
- <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/144">#144</a> </td>
+ <td width=100>2023.10.16</td>
+ <td width=400>추가 기능 : <br>확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 <br> Lesion List UI & UX 변경</td>
+ <td width=400>Label List 창의 Clear, Visible(눈모양) 아이콘 변경<br>Auto Segmentation 아이콘 위치 및 이미지 변경<br><br> before : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/f5f8bc49-e5e8-42be-b297-d52dcf8c2aa1"/><br><br> after : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/350f7e8a-c397-4f20-b091-171aea9d1ce0)"/><br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/92">#92</a> </td>
 </tr>
 
 <tr>
@@ -130,4 +130,40 @@
 </tr>
 </table>
 
+<table>
+<tr>
+ <td width=100>적용 일자</td>
+ <td width=400>Bug-문제 상황/추가 기능-배경</td>
+ <td width=400>테스트 절차</td>
+ <td width=100>관련 이슈</td>
+</tr>
+
+<tr>
+ <td width=100>2023.10.16</td>
+ <td width=400> 추가 기능 : <br>Breast 버전으로 설정된 아이콘, 로고 이미지 변경</td>
+ <td width=400>상단 메뉴 및 설정창의 로고 아이콘 변경<br><br> before : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/2b03e13a-eb6a-4d0c-a501-74ecb9e75c34)"/><br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/a6cf362a-dafd-4393-b31e-948048a23e7a)"/><br><br>after : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/696a4664-397d-45f5-b0d7-e575349db21a)"/><br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/39783c6f-5b10-4d07-b2a3-e8a6e9779397)"/><br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/150">#150</a> </td>
+</tr>
+
+<tr>
+ <td width=100>2023.10.16</td>
+ <td width=400>추가 기능 : <br>확증 임상에서 사용하는 버전과 새로운 아이콘 및 사용법에 따른 <br> Lesion List UI & UX 변경</td>
+ <td width=400>Label List 창의 Clear, Visible(눈모양) 아이콘 변경<br>Auto Segmentation 아이콘 위치 및 이미지 변경<br><br> before : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/f5f8bc49-e5e8-42be-b297-d52dcf8c2aa1"/><br><br> after : <br><img src ="https://github.com/SKIAHongJinHo/thisiscat2/assets/134254983/350f7e8a-c397-4f20-b091-171aea9d1ce0)"/><br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/92">#92</a> </td>
+</tr>
+
+<tr>
+ <td width=100>2023.10.20</td>
+ <td width=400>Bug : <br>AR 데이터를 서버에 업로드하지 않은 상황에서 "AR data is already uploaded" 알림이 발생</td>
+ <td width=400>Patient List 에서 UPLOADED 표시 안 돼 있는 데이터를 연 다음 segmentation 후 server upload 버튼 클릭 시 <br><br> before : <br>"AR data is already uploaded" 알림 발생 <br><br>after : <br>알림 없이 업로드 성공 <br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/141">#141</a> </td>
+</tr>
+
+<tr>
+ <td width=100>2023.08.31</td>
+ <td width=400>추가 기능 : <br>Processor 실행 중에 발생한 Crash Log 를 서버에서 수집하여<br> 개발자가 디버깅에 이용할 필요</td>
+ <td width=400>Processor 실행 중 Crash를 발생하면 해당 Log 서버 업로드 <br><br> before : <br> 미적용 <br><br> after : <br> 지원 및 dev page에서 확인 가능 <br> &nbsp;</td>
+ <td width=100> <a href = "https://github.com/dev-skia/mars-processor/issues/34">#34</a> </td>
+</tr>
+</table>
 
