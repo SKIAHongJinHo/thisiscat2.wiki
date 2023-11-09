@@ -4,8 +4,7 @@
 # Server Upload
 
 <table>
-<tr>
-</tr>
+
 <tr>
  <th width=100><b>적용 일자</b></th>
  <th width=400><b>Bug-문제 상황/추가 기능-배경</b></th>
