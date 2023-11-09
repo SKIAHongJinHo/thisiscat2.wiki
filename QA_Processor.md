@@ -1,3 +1,5 @@
+# Server Upload
+
 <table>
 <tr>
  <td width=100>적용 일자</td>
@@ -31,11 +33,10 @@
 </tr>
 </table>
 
-# Server Upload
 
 
-|적용 일자|Bug-문제 상황/추가 기능-배경|테스트 절차|관련 이슈|
-|:---|:---|:---|:---|
+
+
 
 
 ||  | |[#34](https://github.com/dev-skia/mars-processor/issues/34)|
