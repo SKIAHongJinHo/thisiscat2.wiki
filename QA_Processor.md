@@ -8,7 +8,7 @@
 |2023.10.13| 추가 기능 : <br>Server Upload 실패 시 더 이상 진행할 수 없기 때문에 사용자에게 정보를 알려줄 알림이 필요 |Upload 에 실패 시 경고 알림창<br><br> before : <br>없음<br><br>after : <br>발생 <br> &nbsp;|[#118](https://github.com/dev-skia/mars-processor/issues/118)|
 |2023.10.13| Bug : <br>Bone Segmentation 후 Server 로 Upload 가 미작동|Bone Segmentation 후 Server 로 Upload 시<br><br> before : <br> 실패 <br><br>after : <br>성공 및 dev 페이지에서 데이터 확인 가능 <br> &nbsp;|[#144](https://github.com/dev-skia/mars-processor/issues/144)|
 |2023.10.20|  Bug : <br>AR 데이터를 서버에 업로드하지 않은 상황에서 "AR data is already uploaded" 알림이 발생| Patient List 에서 UPLOADED 표시 안 돼 있는 데이터를 연 다음 segmentation 후 server upload 버튼 클릭 시 <br><br> before : <br>"AR data is already uploaded" 알림 발생 <br><br>after : <br>알림 없이 업로드 성공 <br> &nbsp;|[#141](https://github.com/dev-skia/mars-processor/issues/141)|
-|2023.08.31| 추가 기능 : <br>Processor 실행 중에 발생한 Crash Log 를 서버에서 수집하여 개발자가 디버깅에 이용할 필요 | Processor 실행 중 Crash를 발생하면 해당 Log 서버 업로드 <br><br> before : <br> 미적용 <br><br> after : <br> 지원 및 dev page에서 확인 가능 <br> &nbsp;|[#34](https://github.com/dev-skia/mars-processor/issues/34)|
+|2023.08.31| 추가 기능 : <br>Processor 실행 중에 발생한 Crash Log 를 서버에서 수집하여<br> 개발자가 디버깅에 이용할 필요 | Processor 실행 중 Crash를 발생하면 해당 Log 서버 업로드 <br><br> before : <br> 미적용 <br><br> after : <br> 지원 및 dev page에서 확인 가능 <br> &nbsp;|[#34](https://github.com/dev-skia/mars-processor/issues/34)|
 
 # Volume 및 Nrrd
 
@@ -17,7 +17,7 @@
 |:---|:---|:---|:---|
 |2023.10.03| Bug : <br>Skin 을 일부분 지운뒤 Show AR 작동시 반영 안되는 문제 | Eraser 로 Skin 삭제 후 Show AR 사용 시 AR Mesh 가 Segmentation 의 <br><br> before : <br>변경 사항을 미반영<br><br> after : <br>최신 변경 사항을 반영<br> &nbsp;|[#130](https://github.com/dev-skia/mars-processor/issues/130)|
 |2023.09.28| 추가 기능 :<br>App 에서 사용할 Label Color 값을 Processor 에서<br> Nrrd 파일에 저장할 필요 |Dicom File을 신규로 올린 다음 lesion , Skin , Bone을 생성한 다음 캐시 폴더의 nrrd 파일의 값이 <br><br> before : <br>`lesion1:= 3` 형식으로 저장되고 Color값 및 Nrrd Version 정보가 없다<br><br>after : <br> `segValue`와 Color 가 `{ Key :Value }` 형태로 저장, Nrrd Version 정보 제공 및 App에서 Label Color를 확인 가능<br> &nbsp;|[#122](https://github.com/dev-skia/mars-processor/issues/122)|
-|2023.09.25| 추가 기능 : <br>상단 메뉴바의 logout을 이용하는 경우 Slice View와<br>3D View에 데이터가 남아 있어 조작이 가능하여 View Clear 기능 필요|Dicom 파일을 Patient List에서 연 다음 상단 메뉴의 Logout을 이용하여 View의 데이터가<br><br>before : <br>남아있음<br><br> after : <br> 없어짐<br> &nbsp;|[#3](https://github.com/dev-skia/mars-processor/issues/3)|
+|2023.09.25| 추가 기능 : <br>상단 메뉴바의 logout을 이용하는 경우 <br>Slice View와3D View에 데이터가 남아 있어 조작이 가능하여<br> View Clear 기능 필요|Dicom 파일을 Patient List에서 연 다음 상단 메뉴의 Logout을 이용하여 View의 데이터가<br><br>before : <br>남아있음<br><br> after : <br> 없어짐<br> &nbsp;|[#3](https://github.com/dev-skia/mars-processor/issues/3)|
 |2023.08.31| 추가 기능 : <br>Label Clear 시 실행 속도가 느린 UpdateRoi 구조 개선 필요|거의 모든 volume을 Brush로 칠하여 해당 label을 Clear 하면<br><br> before : <br>(1 ~ 10)초 사이의 시간이 걸림 <br><br> after : <br>(1 ~ 4)초 정도의 실행 시간이 걸림  <br> &nbsp; |[#48](https://github.com/dev-skia/mars-processor/issues/48)|
 |2023.09.12| Bug : <br>한글 encoding 사용 시 nrrd header가 비정상적으로 커져 업로드가 오래 걸리는 문제 발생 |Processor에서 AR File 생성 및 업로드 시 5초 <br><br> before: <br>이상 걸리고 nrrd 파일 용량이 30mb를 초과 <br><br> after: <br>미만의 시간이 걸리고 nrrd 파일 용량이 1mb  미만 <br> &nbsp; |[#113](https://github.com/dev-skia/mars-processor/issues/113) |
 |2023.10.20 |Bug : <br>Patient List에서 환자 데이터 Open시 IndexOutOfRangeException Error 발생 |Patient ID : `AN_ID_20230628161133` , Series ID : `251` 파일<br><br> before : <br> 열면 Crash Log가 발생 <br><br> after : <br>정상적으로 열 수 있다  <br> &nbsp; |[#148](https://github.com/dev-skia/mars-processor/issues/148)|
