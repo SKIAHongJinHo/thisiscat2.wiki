@@ -33,14 +33,6 @@
 </tr>
 </table>
 
-
-
-
-
-
-
-||  | |[#34](https://github.com/dev-skia/mars-processor/issues/34)|
-
 # Volume 및 Nrrd
 
 
