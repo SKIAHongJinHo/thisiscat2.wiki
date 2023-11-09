@@ -6,7 +6,7 @@
  <td width=100><b>적용 일자</b></td>
  <td width=400><b>Bug-문제 상황/추가 기능-배경</b></td>
  <td width=400><b>테스트 절차</b></td>
- <td width=100><b>관련 이슈</b></td>
+ <td width=100><span>관련 이슈</span></td>
 </tr>
 
 <tr>
